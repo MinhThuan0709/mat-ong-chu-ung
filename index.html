@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html class="light" lang="vi">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Mật Ong Chú Ưng Hưng Yên - Truy Xuất & Purity</title>
+    <meta name="description" content="Mật ong hoa nhãn Hưng Yên 100% nguyên chất từ trại ong Chú Ưng - 32 năm gìn giữ nghề truyền thống. Truy xuất nguồn gốc minh bạch, đạt chuẩn TCVN 12605:2019."/>
+    <meta property="og:title" content="Mật Ong Chú Ưng Hưng Yên - 100% Nguyên Chất"/>
+    <meta property="og:description" content="Mật ong hoa nhãn nguyên chất từ vườn nhãn lồng Khoái Châu. Truy xuất nguồn gốc từng lô hàng."/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:image" content="./assets/images/ai_hero.png"/>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="js/tailwind.js"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans for elegant titles, Work Sans for technical data -->
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Custom Tailwind Configuration aligned with DESIGN.md -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              background: '#fcf9f3',
+              surface: '#fcf9f3',
+              'surface-dim': '#dcdad4',
+              'surface-bright': '#fcf9f3',
+              'surface-container-lowest': '#ffffff',
+              'surface-container-low': '#f6f3ed',
+              'surface-container': '#f0eee8',
+              'surface-container-high': '#ebe8e2',
+              'surface-container-highest': '#e5e2dc',
+              'on-surface': '#1c1c18',
+              'on-surface-variant': '#514533',
+              'outline': '#847560',
+              'outline-variant': '#d6c4ac',
+              primary: '#7f5700',
+              'on-primary': '#ffffff',
+              'primary-container': '#f2a900',
+              'on-primary-container': '#614200',
+              secondary: '#9a4600',
+              'on-secondary': '#ffffff',
+              'secondary-container': '#fd8a3e',
+              'on-secondary-container': '#672c00',
+              tertiary: '#496639',
+              'on-tertiary': '#ffffff',
+              'tertiary-container': '#a0c18c',
+              'on-tertiary-container': '#334f25',
+              error: '#ba1a1a',
+              'on-error': '#ffffff'
+            },
+            borderRadius: {
+              'sm': '0.25rem',
+              'DEFAULT': '0.5rem', // 8px for inputs and buttons
+              'md': '0.75rem',
+              'lg': '1rem',       // 16px for cards & images
+              'xl': '1.5rem',      // 24px for promo blocks
+              'full': '9999px'
+            },
+            fontFamily: {
+              sans: ['Outfit', 'sans-serif'],
+              label: ['Work Sans', 'sans-serif']
+            },
+            spacing: {
+              'base': '8px',
+              'gutter-desktop': '24px',
+              'margin-desktop': '80px',
+              'gutter-mobile': '16px',
+              'margin-mobile': '20px'
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Link to custom external stylesheet -->
+    <link rel="stylesheet" href="css/styles.css"/>
+    
+    <!-- Favicon & PWA Manifest & Theme Color -->
+    <link rel="icon" type="image/png" href="./assets/images/icon-192.png"/>
+    <link rel="manifest" href="./manifest.json"/>
+    <meta name="theme-color" content="#7f5700"/>
+    
+    <!-- Third-party Libraries (Chart.js & Vanilla-tilt) -->
+    <script src="js/chart.js" defer></script>
+    <script src="js/vanilla-tilt.js" defer></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="css/aos.css" rel="stylesheet">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Mật Ong Chú Ưng Hưng Yên",
+      "description": "Mật ong hoa nhãn nguyên chất 100% từ vườn nhãn lồng Khoái Châu, Hưng Yên. 32 năm gìn giữ nghề truyền thống.",
+      "image": "./assets/images/ai_hero.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Khoái Châu",
+        "addressRegion": "Hưng Yên",
+        "addressCountry": "VN"
+      },
+      "priceRange": "250000-680000 VND"
+    }
+    </script>
+</head>
+<body class="bg-background text-on-surface dark:bg-surface-dim dark:text-surface-container-lowest font-sans antialiased overflow-x-hidden min-h-screen flex flex-col transition-colors duration-300">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-primary focus:text-on-primary focus:px-4 focus:py-2 focus:rounded">Chuyển đến nội dung chính</a>
+
+    <!-- Header / NavBar -->
+    <header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-[#110f0c]/85 backdrop-blur-xl border-b border-outline-variant/20 dark:border-outline/20 shadow-sm transition-all duration-300">
+        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto">
+            <a href="#home" class="flex items-center gap-2 group">
+                <span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim text-3xl fill-icon transition-transform duration-300 group-hover:rotate-12">hive</span>
+                <span class="font-bold text-lg md:text-xl text-primary dark:text-primary-fixed-dim tracking-wide">Mật Ong Chú Ưng</span>
+                <span id="mobile-breadcrumb" class="md:hidden text-[9px] font-bold bg-secondary-container/20 text-secondary dark:text-inverse-primary px-2 py-0.5 rounded border border-secondary-container/30 ml-1.5 self-center">Trang Chủ</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex gap-8 items-center font-semibold text-sm relative">
+                <div id="nav-indicator" class="absolute bottom-[-6px] h-0.5 bg-primary dark:bg-primary-fixed-dim transition-all duration-300 pointer-events-none" style="left: 0; width: 0;"></div>
+                <a class="text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200" href="#home" id="nav-home">Trang Chủ</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200" href="#story" id="nav-story">Câu Chuyện</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200" href="#traceability" id="nav-traceability">Truy Xuất Lô Hàng</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200" href="#compliance" id="nav-compliance">Quy Trình & Tuân Thủ</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200" href="#gallery" id="nav-gallery">Thư Viện Ảnh/Video</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200" href="#products" id="nav-products">Sản Phẩm</a>
+            </nav>
+            
+            <div class="flex items-center gap-3">
+                <!-- Dark Mode Toggle Button -->
+                <button class="p-2 text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 flex items-center justify-center" id="btn-dark-mode" title="Đổi chế độ Sáng/Tối" aria-label="Đổi chế độ Sáng/Tối">
+                    <span class="material-symbols-outlined text-2xl" id="dark-mode-icon">dark_mode</span>
+                </button>
+
+                <!-- Shopping Cart Icon with Badge -->
+                <button onclick="toggleCartDrawer(true)" class="relative p-2 text-on-surface-variant dark:text-surface-container-highest hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200" id="btn-cart-nav" aria-label="Giỏ hàng">
+                    <span class="material-symbols-outlined text-2xl">shopping_cart</span>
+                    <span class="absolute top-0 right-0 bg-secondary text-on-secondary text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center hidden" id="cart-badge">0</span>
+                </button>
+                
+                <a href="#traceability" class="hidden sm:inline-flex items-center gap-2 bg-primary text-on-primary font-semibold text-xs px-4 py-2.5 rounded hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 hover:scale-105 active:scale-95 shadow-md">
+                    <span class="material-symbols-outlined text-sm">qr_code_scanner</span>
+                    Truy Xuất
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden flex items-center justify-center p-2 text-on-surface-variant dark:text-surface-container-highest hover:text-primary transition-colors duration-200" id="btn-mobile-menu" aria-label="Menu điều hướng">
+                    <span class="material-symbols-outlined text-2xl" id="menu-icon">menu</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Dropdown Menu -->
+        <div class="hidden md:hidden bg-surface-container dark:bg-surface-container-high border-t border-outline-variant/30 transition-all duration-300" id="mobile-menu">
+            <nav class="flex flex-col px-margin-mobile py-4 gap-4 font-semibold text-sm">
+                <a class="text-on-surface-variant dark:text-surface-container-highest py-2 border-b border-outline-variant/20" href="#home">Trang Chủ</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest py-2 border-b border-outline-variant/20" href="#story">Câu Chuyện</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest py-2 border-b border-outline-variant/20" href="#traceability">Truy Xuất Lô Hàng</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest py-2 border-b border-outline-variant/20" href="#compliance">Quy Trình & Tuân Thủ</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest py-2 border-b border-outline-variant/20" href="#gallery">Thư Viện Ảnh/Video</a>
+                <a class="text-on-surface-variant dark:text-surface-container-highest py-2" href="#products">Sản Phẩm</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow pt-20" id="main-content">
+
+        <!-- ==================== SECTION: HOME ==================== -->
+        <section class="tab-content" id="section-home">
+            <!-- Hero Section -->
+            <div class="relative min-h-[75vh] flex items-center overflow-hidden px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto py-12">
+                <div id="pollen-container" class="absolute inset-0 overflow-hidden pointer-events-none z-[5]"></div>
+                <div class="absolute inset-0 z-0 honeycomb-pattern"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10 w-full">
+                    <div class="flex flex-col gap-6">
+                        <div class="inline-flex items-center gap-2 bg-tertiary-container/30 text-tertiary dark:text-tertiary-fixed font-label font-semibold text-[11px] uppercase tracking-wider px-3 py-1.5 rounded w-fit">
+                            <span class="material-symbols-outlined text-sm fill-icon">verified</span>
+                            100% Tự Nhiên & Truy Xuất Nguồn Gốc
+                        </div>
+                        <h1 class="text-4xl md:text-5xl font-extrabold text-primary dark:text-primary-fixed-dim leading-tight">
+                            Mật Ong Hoa Nhãn <br class="hidden sm:inline"/>
+                            <span class="text-secondary dark:text-inverse-primary">Tinh Túy Thiên Nhiên Hưng Yên</span>
+                        </h1>
+                        <p class="text-on-surface-variant dark:text-surface-container-highest text-base md:text-lg leading-relaxed max-w-xl">
+                            Nuôi dưỡng và thu hoạch từ những vườn nhãn lồng cổ thụ tại Khoái Châu, Hưng Yên. Cam kết 100% nguyên chất, minh bạch chỉ số phân tích hóa lý của từng lô hàng.
+                        </p>
+                        <div class="flex flex-wrap gap-4 mt-2">
+                            <a href="#traceability" class="bg-primary text-on-primary font-bold px-6 py-3 rounded hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 hover:scale-105 active:scale-95 shadow-md flex items-center gap-2">
+                                <span class="material-symbols-outlined">search_check</span>
+                                Kiểm tra nguồn gốc
+                            </a>
+                            <a href="#products" class="border-2 border-secondary dark:border-inverse-primary text-secondary dark:text-inverse-primary font-bold px-6 py-3 rounded hover:bg-secondary hover:text-on-secondary transition-all duration-300 hover:scale-105 active:scale-95 shadow-sm">
+                                Xem sản phẩm
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative w-full h-[320px] md:h-[450px] rounded-lg overflow-hidden honey-shadow animate-float group cursor-pointer border border-outline-variant/30 dark:border-outline/30">
+                        <video autoplay loop muted playsinline poster="./assets/images/z7934929440485_76e91373594de70c3f753f08b91b9a31.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <source src="./assets/videos/7934933813574.mp4" type="video/mp4">
+                            Trình duyệt không hỗ trợ xem video.
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent flex items-end p-6">
+                            <p class="text-white font-bold text-sm tracking-wide bg-primary/80 backdrop-blur-sm px-4 py-1.5 rounded">Cận cảnh dòng mật hoa nhãn rót chảy vàng óng</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Highlights -->
+            <div class="bg-surface-container-low dark:bg-surface-container/20 py-16 px-margin-mobile md:px-margin-desktop">
+                <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low p-8 rounded-lg border border-outline-variant/20 dark:border-outline/30 honey-shadow-hover flex flex-col gap-4">
+                        <span class="material-symbols-outlined text-4xl text-primary dark:text-primary-fixed-dim fill-icon">history_edu</span>
+                        <h3 class="font-bold text-lg text-primary dark:text-primary-fixed-dim"><span data-count-to="32" data-count-suffix=" Năm">32 Năm</span> Gìn Giữ Nghề</h3>
+                        <p class="text-sm text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                            Khởi đầu từ năm 1993 tại Khoái Châu, Hưng Yên. Chú Ưng đã dành hơn 32 năm kiên trì với phương pháp lấy mật chín tự nhiên truyền thống.
+                        </p>
+                        <a href="#story" class="text-secondary dark:text-inverse-primary font-bold text-xs hover:text-primary flex items-center gap-1 group mt-2">
+                            Đọc câu chuyện của Chú Ưng <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">east</span>
+                        </a>
+                    </div>
+                    
+                    <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low p-8 rounded-lg border border-outline-variant/20 dark:border-outline/30 honey-shadow-hover flex flex-col gap-4">
+                        <span class="material-symbols-outlined text-4xl text-primary dark:text-primary-fixed-dim fill-icon">analytics</span>
+                        <h3 class="font-bold text-lg text-primary dark:text-primary-fixed-dim">Minh Bạch Chỉ Số Lab</h3>
+                        <p class="text-sm text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                            Mỗi lô mật đều được kiểm nghiệm độc lập về độ ẩm, hàm lượng đường HMF, sucrose. Đối chiếu trực tiếp với Tiêu chuẩn Quốc gia TCVN 12605:2019.
+                        </p>
+                        <a href="#compliance" class="text-secondary dark:text-inverse-primary font-bold text-xs hover:text-primary flex items-center gap-1 group mt-2">
+                            Xem hồ sơ kiểm nghiệm <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">east</span>
+                        </a>
+                    </div>
+                    
+                    <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low p-8 rounded-lg border border-outline-variant/20 dark:border-outline/30 honey-shadow-hover flex flex-col gap-4">
+                        <span class="material-symbols-outlined text-4xl text-primary dark:text-primary-fixed-dim fill-icon">qr_code</span>
+                        <h3 class="font-bold text-lg text-primary dark:text-primary-fixed-dim">Truy Xuất Từng Hũ Mật</h3>
+                        <p class="text-sm text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                            Nhập mã lô hàng trên vỏ chai để kiểm tra ngay ngày khai thác, bản đồ vườn nhãn thu hoạch và kết quả phân tích chất lượng của đúng lô hàng đó.
+                        </p>
+                        <a href="#traceability" class="text-secondary dark:text-inverse-primary font-bold text-xs hover:text-primary flex items-center gap-1 group mt-2">
+                            Thử tra cứu nguồn gốc <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">east</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive SVG Apiary Map Section -->
+            <div data-aos="fade-up" class="py-20 px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+                <div class="text-center mb-12">
+                    <span class="font-label font-bold text-xs uppercase tracking-wider text-secondary">Bản Đồ Nguồn Gốc</span>
+                    <h2 class="text-3xl font-bold text-primary dark:text-primary-fixed-dim mt-2">Vùng Nguyên Liệu Khoái Châu</h2>
+                    <p class="text-sm text-on-surface-variant dark:text-surface-container-highest max-w-xl mx-auto mt-2">Nhấp chọn các địa điểm trên bản đồ tương tác để khám phá các vườn ong liên kết xuất sắc của chúng tôi.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                    <!-- Map Box -->
+                    <div class="relative flex flex-col items-center justify-center bg-surface-container-low dark:bg-surface-container/10 p-4 rounded-lg border border-outline-variant/20">
+                        <!-- Weather Widget -->
+                        <div id="farm-weather-info" class="weather-widget absolute top-6 left-6 right-6 z-10 text-xs font-bold text-primary dark:text-primary-fixed-dim px-3 py-2 rounded border border-outline-variant/30 flex items-center justify-center gap-1 shadow-sm">
+                            <span class="material-symbols-outlined text-sm align-middle text-secondary animate-pulse">sync</span> Đang tải dữ liệu thời tiết...
+                        </div>
+                        <svg viewBox="0 0 400 350" class="w-full h-auto mt-10 bg-surface-container-low dark:bg-surface-container-high/30 rounded-lg border border-outline-variant/30 shadow-inner">
+                            <!-- Rivers & Land (Stylized SVG shapes) -->
+                            <!-- Red River path -->
+                            <path d="M 30,0 C 50,80 30,160 50,220 C 70,280 40,320 20,350" fill="none" stroke="#a5c4e0" stroke-width="24" stroke-linecap="round" opacity="0.6"/>
+                            <!-- Land boundary or districts -->
+                            <path d="M 50,0 C 150,20 250,50 350,20 C 380,100 390,200 370,330 C 270,310 170,340 70,330 C 55,270 75,180 50,0 Z" fill="#ebe8e2" class="map-region dark:fill-surface-dim" stroke="#847560" stroke-width="1.5" stroke-dasharray="4"/>
+                            
+                            <!-- Legend -->
+                            <text x="65" y="30" class="text-[9px] font-bold fill-outline tracking-wider font-label">SÔNG HỒNG (RED RIVER)</text>
+                            <text x="280" y="325" class="text-[10px] font-bold fill-outline tracking-wider font-label">KHOÁI CHÂU</text>
+                            
+                            <!-- Pin 1: Ham Tu (Vườn nhãn Hàm Tử) -->
+                            <g class="map-pin" id="pin-ham-tu" onclick="selectApiary('ham-tu')">
+                                <circle cx="160" cy="110" r="14" fill="#f2a900" opacity="0.25" class="animate-ping"/>
+                                <circle cx="160" cy="110" r="6" fill="#7f5700"/>
+                                <text x="172" y="114" class="text-[9px] font-bold fill-primary dark:fill-primary-fixed-dim">Vườn Hàm Tử</text>
+                            </g>
+                            
+                            <!-- Pin 2: Dong Ket (Hợp tác xã Đông Kết) -->
+                            <g class="map-pin" id="pin-dong-ket" onclick="selectApiary('dong-ket')">
+                                <circle cx="280" cy="190" r="14" fill="#f2a900" opacity="0.25" class="animate-ping"/>
+                                <circle cx="280" cy="190" r="6" fill="#7f5700"/>
+                                <text x="188" y="194" class="text-[9px] font-bold fill-primary dark:fill-primary-fixed-dim">HTX Đông Kết</text>
+                            </g>
+                            
+                            <!-- Pin 3: Trung Tam (Trại ong trung tâm) -->
+                            <g class="map-pin" id="pin-trung-tam" onclick="selectApiary('trung-tam')">
+                                <circle cx="210" cy="250" r="14" fill="#f2a900" opacity="0.25" class="animate-ping"/>
+                                <circle cx="210" cy="250" r="6" fill="#7f5700"/>
+                                <text x="222" y="254" class="text-[9px] font-bold fill-primary dark:fill-primary-fixed-dim">Trại Ong Trung Tâm</text>
+                            </g>
+                        </svg>
+                    </div>
+                    
+                    <!-- Detail Card Box -->
+                    <div class="flex items-center justify-center">
+                        <div class="w-full bg-surface dark:bg-surface-container-low border border-outline-variant/30 rounded-lg p-6 honey-shadow flex flex-col gap-5 justify-center min-h-[300px]" id="map-detail-card-container">
+                            
+                            <!-- Prompt when not selected -->
+                            <div id="map-detail-placeholder" class="text-center flex flex-col items-center gap-3 py-10">
+                                <span class="material-symbols-outlined text-4xl text-outline animate-pulse">map</span>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest">Vui lòng click chọn 1 địa danh trên bản đồ để xem chi tiết thông tin vườn ong</p>
+                                <button onclick="selectApiary('trung-tam')" class="text-xs bg-primary text-on-primary font-bold px-4 py-2 rounded hover:bg-primary-container transition-all">Xem Trại Ong Mẫu</button>
+                            </div>
+                            
+                            <!-- Real detail card (Hidden initially) -->
+                            <div id="map-detail-card" class="hidden flex flex-col md:flex-row gap-6">
+                                <div class="w-full md:w-2/5 h-48 md:h-auto rounded overflow-hidden border border-outline-variant/20">
+                                    <img id="map-detail-img" src="" alt="Vườn ong Chú Ưng" class="w-full h-full object-cover"/>
+                                </div>
+                                <div class="w-full md:w-3/5 flex flex-col gap-3.5 text-xs text-on-surface-variant dark:text-surface-container-highest">
+                                    <h3 id="map-detail-title" class="text-lg font-bold text-primary dark:text-primary-fixed-dim">Vườn ong Hàm Tử</h3>
+                                    
+                                    <ul class="flex flex-col gap-2 border-b border-outline-variant/20 pb-3">
+                                        <li class="flex justify-between">
+                                            <span>Chủ hộ chăn nuôi:</span>
+                                            <strong id="map-detail-farmer" class="text-on-surface dark:text-white">Ông A</strong>
+                                        </li>
+                                        <li class="flex justify-between">
+                                            <span>Kinh nghiệm:</span>
+                                            <strong id="map-detail-exp" class="text-on-surface dark:text-white">32 năm</strong>
+                                        </li>
+                                        <li class="flex justify-between">
+                                            <span>Quy mô:</span>
+                                            <strong id="map-detail-size" class="text-on-surface dark:text-white">5 Hécta</strong>
+                                        </li>
+                                        <li class="flex justify-between">
+                                            <span>Số lượng:</span>
+                                            <strong id="map-detail-hives" class="text-on-surface dark:text-white">Hơn 20 đàn</strong>
+                                        </li>
+                                        <li class="flex justify-between">
+                                            <span>Chất mật:</span>
+                                            <strong id="map-detail-type" class="text-tertiary font-bold">Mật hạng A</strong>
+                                        </li>
+                                    </ul>
+                                    
+                                    <p id="map-detail-desc" class="leading-relaxed text-[11px]"></p>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Section -->
+            <div class="bg-surface-container-low dark:bg-surface-container/20 py-16 px-margin-mobile md:px-margin-desktop">
+                                  <div data-aos="zoom-in" class="relative w-full aspect-video rounded-lg overflow-hidden honey-shadow border border-outline-variant/30 dark:border-outline/30 mt-4 group">
+                        <video controls class="w-full h-full object-cover">
+                            <source src="./assets/videos/7934933813574.mp4" type="video/mp4">
+                            Trình duyệt của bạn không hỗ trợ phát video.
+                        </video>
+                    </div>
+                </div>
+        </section>
+
+        <!-- ==================== SECTION: STORY ==================== -->
+        <section class="tab-content hidden" id="section-story">
+            <div class="max-w-[1000px] mx-auto px-margin-mobile py-12 md:py-16 flex flex-col gap-14">
+                
+                <!-- Section Header -->
+                <div class="text-center flex flex-col gap-4">
+                    <span class="font-label font-bold text-xs uppercase tracking-wider text-secondary">Brand Legacy</span>
+                    <h1 data-aos="fade-up" class="text-4xl font-extrabold text-primary dark:text-primary-fixed-dim">Hành Trình Gìn Giữ Vị Ngọt Quê Hương</h1>
+                    <p class="text-on-surface-variant dark:text-surface-container-highest text-base max-w-xl mx-auto">
+                        32 năm kiên định nuôi ong chín sáp tự nhiên giữa lòng thủ phủ nhãn lồng Khoái Châu, Hưng Yên.
+                    </p>
+                </div>
+
+                <!-- Intro split grid (Inspiration from luxury sites: Stats + Image) -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 flex flex-col gap-6" data-aos="fade-right">
+                        <h2 class="text-2xl font-bold text-primary dark:text-primary-fixed-dim leading-tight">
+                            Câu chuyện khởi nguồn từ tình yêu đất mẹ và những cánh ong mật
+                        </h2>
+                        <p class="text-on-surface-variant dark:text-surface-container-highest text-sm md:text-base leading-relaxed">
+                            Từ năm 1993, khi vùng đất Khoái Châu còn hoang sơ và người dân chủ yếu canh tác nhãn theo phương pháp truyền thống, Chú Nguyễn Văn Ưng đã nhận ra giá trị vô giá của loài ong mật nội địa. Những hòm ong đầu tiên được đặt dưới gốc nhãn cổ thụ đã khởi đầu cho một hành trình kéo dài hơn ba thập kỷ, chắt lọc tinh hoa mật ngọt nguyên chất 100%.
+                        </p>
+                        
+                        <!-- Premium Stats Grid -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-2">
+                            <div class="p-4 rounded-lg bg-surface-container-low dark:bg-surface-container/20 border border-outline-variant/30 dark:border-outline/30 text-center flex flex-col gap-1 hover:border-secondary transition-all">
+                                <span class="text-2xl font-extrabold text-secondary">32+</span>
+                                <span class="text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest uppercase">Năm kinh nghiệm</span>
+                            </div>
+                            <div class="p-4 rounded-lg bg-surface-container-low dark:bg-surface-container/20 border border-outline-variant/30 dark:border-outline/30 text-center flex flex-col gap-1 hover:border-secondary transition-all">
+                                <span class="text-2xl font-extrabold text-secondary">60+</span>
+                                <span class="text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest uppercase">Đàn ong nội</span>
+                            </div>
+                            <div class="p-4 rounded-lg bg-surface-container-low dark:bg-surface-container/20 border border-outline-variant/30 dark:border-outline/30 text-center flex flex-col gap-1 hover:border-secondary transition-all">
+                                <span class="text-2xl font-extrabold text-secondary">20+</span>
+                                <span class="text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest uppercase">Hộ liên kết</span>
+                            </div>
+                            <div class="p-4 rounded-lg bg-surface-container-low dark:bg-surface-container/20 border border-outline-variant/30 dark:border-outline/30 text-center flex flex-col gap-1 hover:border-secondary transition-all">
+                                <span class="text-2xl font-extrabold text-secondary">100%</span>
+                                <span class="text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest uppercase">Nguyên chất</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI Illustration on Right with label -->
+                    <div class="lg:col-span-5" data-aos="fade-left">
+                        <div class="relative rounded-lg overflow-hidden border border-outline-variant/30 dark:border-outline/30 shadow-lg group">
+                            <img src="./assets/images/ai_beekeeper.png" alt="Minh họa vườn ong Chú Ưng nghệ thuật" class="w-full aspect-[4/3] sm:aspect-square object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy"/>
+                            <div class="absolute bottom-3 right-3 bg-black/60 backdrop-blur-md text-white text-[9px] font-bold px-2 py-0.5 rounded flex items-center gap-1">
+                                <span>✨</span> Hình ảnh minh họa do AI tạo
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive "Quy Tắc 3 KHÔNG" Grid -->
+                <div class="flex flex-col gap-6">
+                    <div class="text-center">
+                        <h3 class="text-xl font-bold text-primary dark:text-primary-fixed-dim">Triết Lý Nuôi Ong "3 KHÔNG" Bền Vững</h3>
+                        <p class="text-xs text-on-surface-variant dark:text-surface-container-highest mt-1">
+                            Bảo chứng cho chất lượng mật hoa nhãn chuẩn VietGAP hàng đầu tại Hưng Yên.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Card 1 -->
+                        <div class="glass-card p-6 rounded-lg border border-outline-variant/30 dark:border-outline/30 hover:border-secondary transition-all duration-300 flex flex-col gap-4 relative group hover:-translate-y-1">
+                            <div class="w-10 h-10 rounded-full bg-red-100 dark:bg-red-950/40 text-red-600 dark:text-red-400 flex items-center justify-center">
+                                <span class="material-symbols-outlined">gpp_bad</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim flex items-center gap-1.5">
+                                    Không Hóa Chất Bảo Vệ
+                                </h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest mt-2 leading-relaxed">
+                                    Đàn ong được nuôi cách ly hoàn toàn khỏi thuốc bảo vệ thực vật. Vườn nhãn liên kết cam kết không phun xịt hóa chất độc hại trong mùa hoa nhãn nở rộ.
+                                </p>
+                            </div>
+                            <span class="absolute top-3 right-3 bg-red-100 dark:bg-red-950/40 text-red-600 dark:text-red-400 text-[8px] font-bold px-1.5 py-0.5 rounded uppercase">Cam Kết</span>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="glass-card p-6 rounded-lg border border-outline-variant/30 dark:border-outline/30 hover:border-secondary transition-all duration-300 flex flex-col gap-4 relative group hover:-translate-y-1">
+                            <div class="w-10 h-10 rounded-full bg-amber-100 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+                                <span class="material-symbols-outlined">water_drop</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim flex items-center gap-1.5">
+                                    Không Pha Nước Đường
+                                </h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest mt-2 leading-relaxed">
+                                    Mật ong được thu hoạch 100% tự nhiên từ mật hoa nhãn vụ xuân. Cam kết không cho ong ăn đường, mật không bị biến đổi hương vị và giữ trọn enzym bổ dưỡng.
+                                </p>
+                            </div>
+                            <span class="absolute top-3 right-3 bg-amber-100 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 text-[8px] font-bold px-1.5 py-0.5 rounded uppercase">Cam Kết</span>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="glass-card p-6 rounded-lg border border-outline-variant/30 dark:border-outline/30 hover:border-secondary transition-all duration-300 flex flex-col gap-4 relative group hover:-translate-y-1">
+                            <div class="w-10 h-10 rounded-full bg-green-100 dark:bg-green-950/40 text-green-600 dark:text-green-400 flex items-center justify-center">
+                                <span class="material-symbols-outlined">verified</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim flex items-center gap-1.5">
+                                    Không Khai Thác Non
+                                </h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest mt-2 leading-relaxed">
+                                    Chỉ tiến hành quay ly tâm thu hoạch mật chín khi cầu ong đã được ong vít nắp sáp từ 70% trở lên. Đảm bảo độ ẩm tự nhiên dưới 20% và mật đậm đặc nhất.
+                                </p>
+                            </div>
+                            <span class="absolute top-3 right-3 bg-green-100 dark:bg-green-950/40 text-green-600 dark:text-green-400 text-[8px] font-bold px-1.5 py-0.5 rounded uppercase">Cam Kết</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulated Interview Audio Player Widget -->
+                <div class="glass-card p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow flex flex-col gap-6" data-aos="fade-up">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div class="flex items-center gap-3">
+                            <!-- Play button -->
+                            <button onclick="toggleSimulatedAudio()" class="w-12 h-12 rounded-full bg-primary text-on-primary hover:scale-105 active:scale-95 transition-all flex items-center justify-center shadow-md">
+                                <span id="story-audio-play-icon" class="material-symbols-outlined text-2xl">play_arrow</span>
+                            </button>
+                            <div>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim">Chia sẻ từ Chú Nguyễn Văn Ưng</h4>
+                                <p class="text-[10px] text-on-surface-variant dark:text-surface-container-highest mt-0.5">Sáng lập thương hiệu • Trực tiếp từ vườn nhãn Hàm Tử, Khoái Châu</p>
+                            </div>
+                        </div>
+
+                        <!-- Audio Visualizer Waves (Animated by CSS when playing) -->
+                        <div id="story-audio-visualizer" class="flex items-center gap-1 h-6 px-4 py-1.5 bg-surface-container-low dark:bg-surface-container/30 rounded border border-outline-variant/20">
+                            <div class="w-1 h-full bg-primary rounded-full transition-all"></div>
+                            <div class="w-1 h-[60%] bg-primary rounded-full transition-all"></div>
+                            <div class="w-1 h-[40%] bg-primary rounded-full transition-all"></div>
+                            <div class="w-1 h-[80%] bg-primary rounded-full transition-all"></div>
+                            <div class="w-1 h-[50%] bg-primary rounded-full transition-all"></div>
+                            <div class="w-1 h-[70%] bg-primary rounded-full transition-all"></div>
+                            <div class="w-1 h-[30%] bg-primary rounded-full transition-all"></div>
+                            <div class="w-1 h-[90%] bg-primary rounded-full transition-all"></div>
+                        </div>
+                    </div>
+
+                    <!-- Voice message subtitles container -->
+                    <div class="relative p-4 rounded bg-surface-container-low dark:bg-surface-container/40 border border-outline-variant/20 italic text-xs text-on-surface dark:text-white leading-relaxed min-h-[50px] flex items-center">
+                        <span id="story-audio-subtitles">"Nhấp nút Phát để nghe câu chuyện đằng sau từng giọt mật chín vít nắp sáp..."</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Milestone Timeline Section -->
+                <div class="flex flex-col gap-8">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-primary dark:text-primary-fixed-dim">Hành Trình Gìn Giữ & Phát Triển</h3>
+                        <p class="text-xs text-on-surface-variant dark:text-surface-container-highest mt-1">
+                            Chọn từng mốc thời gian bên dưới để xem hình ảnh và chi tiết quá trình phát triển thương hiệu.
+                        </p>
+                    </div>
+
+                    <!-- Horizontal timeline selectors -->
+                    <div class="relative flex justify-between items-center max-w-[600px] mx-auto w-full px-4 mb-4">
+                        <!-- Horizontal connector line -->
+                        <div class="absolute left-4 right-4 top-1/2 -translate-y-1/2 h-0.5 bg-outline-variant/30 dark:bg-outline/20 z-0"></div>
+                        <!-- Active line overlay -->
+                        <div id="timeline-active-line" class="absolute left-4 top-1/2 -translate-y-1/2 h-0.5 bg-primary z-0 transition-all duration-300" style="width: 0%;"></div>
+
+                        <!-- 1993 Button -->
+                        <button onclick="switchTimelineYear('1993')" id="btn-timeline-1993" class="w-9 h-9 rounded-full bg-primary text-on-primary font-bold text-xs flex items-center justify-center z-10 shadow transition-all duration-300 relative">
+                            93
+                            <span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-primary dark:text-primary-fixed-dim">1993</span>
+                        </button>
+                        <!-- 2000 Button -->
+                        <button onclick="switchTimelineYear('2000')" id="btn-timeline-2000" class="w-9 h-9 rounded-full bg-surface dark:bg-surface-container border-2 border-outline-variant/60 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs flex items-center justify-center z-10 hover:border-primary transition-all duration-300 relative">
+                            00
+                            <span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest">2000s</span>
+                        </button>
+                        <!-- 2023 Button -->
+                        <button onclick="switchTimelineYear('2023')" id="btn-timeline-2023" class="w-9 h-9 rounded-full bg-surface dark:bg-surface-container border-2 border-outline-variant/60 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs flex items-center justify-center z-10 hover:border-primary transition-all duration-300 relative">
+                            23
+                            <span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest">2023</span>
+                        </button>
+                        <!-- 2026 Button -->
+                        <button onclick="switchTimelineYear('2026')" id="btn-timeline-2026" class="w-9 h-9 rounded-full bg-surface dark:bg-surface-container border-2 border-outline-variant/60 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs flex items-center justify-center z-10 hover:border-primary transition-all duration-300 relative">
+                            26
+                            <span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest">2026</span>
+                        </button>
+                    </div>
+
+                    <!-- Milestone Card display area with animation -->
+                    <div id="timeline-card-container" class="mt-4 glass-card p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow grid grid-cols-1 md:grid-cols-12 gap-6 items-center min-h-[300px] transition-all duration-300 opacity-100">
+                        <!-- Left image display with badge -->
+                        <div class="md:col-span-5 relative rounded-lg overflow-hidden border border-outline-variant/20 shadow-md aspect-video md:aspect-[4/3] bg-black">
+                            <img id="timeline-card-img" src="./assets/images/z7934929440576_ef7aade50c075534d3780c11ba32d988.jpg" alt="Cột mốc lịch sử" class="w-full h-full object-cover"/>
+                            <!-- Media label -->
+                            <div id="timeline-card-badge" class="absolute bottom-3 right-3 bg-green-800/80 backdrop-blur-sm text-white text-[8px] font-bold px-2 py-0.5 rounded flex items-center gap-1 shadow-sm">
+                                <span>📸</span> Ảnh thực tế 100% từ trại ong Chú Ưng
+                            </div>
+                        </div>
+
+                        <!-- Right text contents -->
+                        <div class="md:col-span-7 flex flex-col gap-3">
+                            <span id="timeline-card-date" class="text-xs font-bold text-secondary uppercase tracking-wider">Cột mốc khởi nghiệp</span>
+                            <h4 id="timeline-card-title" class="text-xl font-bold text-primary dark:text-primary-fixed-dim">Năm 1993 - Gắn Bó Với Nghề Nuôi Ong</h4>
+                            <p id="timeline-card-desc" class="text-xs sm:text-sm text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                                Chú Nguyễn Văn Ưng bắt đầu tìm tòi, nhân đàn và đặt những hòm ong nội địa đầu tiên dưới gốc cây nhãn lồng Khoái Châu, Hưng Yên. Thời điểm này đánh dấu cột mốc đặt những viên gạch móng đầu tiên cho sự nghiệp nuôi ong bảo vệ sinh thái của gia đình Chú Ưng suốt 32 năm qua.
+                            </p>
+                            <!-- Checklist achievements -->
+                            <ul id="timeline-card-checklists" class="flex flex-col gap-1.5 mt-2">
+                                <li class="flex items-center gap-2 text-xs text-on-surface-variant dark:text-surface-container-highest">
+                                    <span class="material-symbols-outlined text-[14px] text-green-500 font-bold">check</span>
+                                    Khai sinh trại ong Nguyễn Văn Ưng.
+                                </li>
+                                <li class="flex items-center gap-2 text-xs text-on-surface-variant dark:text-surface-container-highest">
+                                    <span class="material-symbols-outlined text-[14px] text-green-500 font-bold">check</span>
+                                    Sử dụng giống ong mật nội địa khỏe mạnh nguyên bản.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Two columns AI illustrated banner to complete the luxury look -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center pt-6 border-t border-outline-variant/20">
+                    <div class="relative rounded-lg overflow-hidden border border-outline-variant/30 dark:border-outline/30 shadow-md group">
+                        <img src="./assets/images/ai_longan_flower_bee.png" alt="Chú ong thụ phấn hoa nhãn Hưng Yên" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy"/>
+                        <div class="absolute bottom-3 right-3 bg-black/60 backdrop-blur-md text-white text-[9px] font-bold px-2 py-0.5 rounded flex items-center gap-1">
+                            <span>✨</span> Hình ảnh minh họa do AI tạo
+                        </div>
+                    </div>
+                    <div class="relative rounded-lg overflow-hidden border border-outline-variant/30 dark:border-outline/30 shadow-md group">
+                        <img src="./assets/images/ai_honey_pour_gold.png" alt="Dòng mật ong nhãn chín vàng óng" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy"/>
+                        <div class="absolute bottom-3 right-3 bg-black/60 backdrop-blur-md text-white text-[9px] font-bold px-2 py-0.5 rounded flex items-center gap-1">
+                            <span>✨</span> Hình ảnh minh họa do AI tạo
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== SECTION: TRACEABILITY ==================== -->
+        <section class="tab-content hidden" id="section-traceability">
+            <div class="max-w-[1000px] mx-auto px-margin-mobile py-12 md:py-16 flex flex-col gap-10">
+                <div class="text-center flex flex-col gap-4">
+                    <span class="font-label font-bold text-xs uppercase tracking-wider text-secondary">Transparency Portal</span>
+                    <h1 class="text-4xl font-extrabold text-primary dark:text-primary-fixed-dim">Truy Xuất Nguồn Gốc Lô Hàng</h1>
+                    <p class="text-on-surface-variant dark:text-surface-container-highest text-base max-w-xl mx-auto">Nhập mã số lô sản xuất (Batch Code) hoặc mở camera giả lập để quét QR quét thử xuất xứ và xem kết quả kiểm nghiệm hóa lý.</p>
+                </div>
+
+                <!-- Traceability Search Input with QR Scanner trigger -->
+                <div class="bg-surface-container-low dark:bg-surface-container/20 p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow flex flex-col md:flex-row gap-4 items-end">
+                    <div class="flex-grow flex flex-col gap-2 w-full">
+                        <label for="input-batch" class="font-label font-bold text-xs uppercase text-on-surface-variant dark:text-surface-container-highest">Nhập mã lô sản phẩm</label>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-3 top-3 text-outline">search</span>
+                            <input type="text" id="input-batch" placeholder="Ví dụ: HY-2024-01 hoặc HY-2024-02" class="w-full bg-surface dark:bg-surface-dim border border-outline-variant rounded py-2.5 pl-10 pr-4 text-on-surface dark:text-white focus:outline-none focus:border-secondary transition-colors font-label uppercase"/>
+                        </div>
+                    </div>
+                    
+                    <div class="w-full md:w-auto flex flex-col sm:flex-row gap-3">
+                        <button id="btn-trace-search" class="w-full sm:w-auto bg-primary text-on-primary font-bold px-8 py-3 rounded hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 hover:scale-105 active:scale-95 shadow-md flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined">search_check</span>
+                            Tra cứu
+                        </button>
+                        
+                        <button onclick="openQRScanner()" class="w-full sm:w-auto border-2 border-primary dark:border-primary-fixed-dim text-primary dark:text-primary-fixed-dim font-bold px-6 py-2.5 rounded hover:bg-primary hover:text-on-primary transition-all duration-300 hover:scale-105 active:scale-95 shadow-sm flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-sm">qr_code_scanner</span>
+                            Quét QR Cảm Biến
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Quick Demo Selectors -->
+                <div class="flex flex-wrap items-center gap-3 justify-center text-xs">
+                    <span class="text-on-surface-variant dark:text-surface-container-highest font-semibold">Hoặc chọn nhanh mã lô mẫu:</span>
+                    <button class="bg-surface dark:bg-surface-container-low border border-outline-variant/50 hover:border-primary text-primary dark:text-primary-fixed-dim px-3 py-1 rounded font-bold transition-all" onclick="selectDemoBatch('HY-2024-01')">Lô Cao Cấp HY-2024-01</button>
+                    <button class="bg-surface dark:bg-surface-container-low border border-outline-variant/50 hover:border-primary text-primary dark:text-primary-fixed-dim px-3 py-1 rounded font-bold transition-all" onclick="selectDemoBatch('HY-2024-02')">Lô Tiêu Chuẩn HY-2024-02</button>
+                </div>
+
+                <!-- Traceability Results Container (Hidden by default, shown on search) -->
+                <div id="trace-results" class="hidden flex flex-col gap-10 pt-4">
+                    <!-- Batch Overview Card -->
+                    <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border border-outline-variant/30 dark:border-outline/30 rounded-lg p-6 md:p-8 honey-shadow flex flex-col md:flex-row justify-between gap-6 bg-gradient-to-br from-surface to-surface-container-low">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-center gap-2">
+                                <span class="bg-primary text-on-primary text-[10px] font-bold uppercase font-label px-2.5 py-1 rounded" id="res-badge">Cao Cấp</span>
+                                <span class="text-sm font-label font-bold text-secondary dark:text-inverse-primary" id="res-batch-id">Lô hàng: HY-2024-01</span>
+                            </div>
+                            <h2 class="text-2xl font-bold text-primary dark:text-primary-fixed-dim" id="res-product-name">Mật Ong Hoa Nhãn Cao Cấp Chú Ưng</h2>
+                            <p class="text-xs text-on-surface-variant dark:text-surface-container-highest flex items-center gap-1">
+                                <span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                                Ngày đóng chai: <span id="res-pack-date" class="font-bold">20/04/2024</span>
+                            </p>
+                        </div>
+                        <div class="flex flex-col md:items-end justify-between gap-2 border-t md:border-t-0 border-outline-variant/20 pt-4 md:pt-0">
+                            <div class="text-left md:text-right">
+                                <span class="text-[10px] uppercase font-label font-bold text-on-surface-variant dark:text-surface-container-highest">Đánh giá lô hàng</span>
+                                <div class="text-tertiary dark:text-tertiary-fixed font-bold text-lg flex items-center gap-1 mt-0.5">
+                                    <span class="material-symbols-outlined fill-icon text-xl">verified_user</span>
+                                    <span id="res-quality-rating">Hạng Thượng Hạng</span>
+                                </div>
+                            </div>
+                            
+                            <div class="flex flex-col md:items-end gap-1.5">
+                                <button onclick="openCertificateLightbox()" class="text-xs text-secondary dark:text-inverse-primary font-bold hover:underline flex items-center gap-1">
+                                    <span class="material-symbols-outlined text-[16px]">file_download</span>
+                                    Xem bản scan phiếu gốc
+                                </button>
+                                <button onclick="printCert()" class="text-xs text-secondary dark:text-inverse-primary font-bold hover:underline flex items-center gap-1">
+                                    <span class="material-symbols-outlined text-[16px]">print</span>
+                                    In phiếu kiểm nghiệm PDF
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Batch Journey Steps -->
+                    <div class="flex flex-col gap-6">
+                        <h3 class="text-xl font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                            <span class="material-symbols-outlined">map</span>
+                            Hành Trình Lô Hàng
+                        </h3>
+                        <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                            <!-- Step 1 -->
+                            <div class="bg-surface-container-low dark:bg-surface-container/10 p-5 rounded-lg border border-outline-variant/20 dark:border-outline/30 flex flex-col gap-2 relative">
+                                <span class="bg-primary text-on-primary text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center font-label">1</span>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim mt-1">Nguồn gốc vườn</h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest" id="res-journey-origin">Xã Hàm Tử, Khoái Châu, Hưng Yên (Vườn nhãn hộ ông Nguyễn Văn Hùng)</p>
+                            </div>
+                            <!-- Step 2 -->
+                            <div class="bg-surface-container-low dark:bg-surface-container/10 p-5 rounded-lg border border-outline-variant/20 dark:border-outline/30 flex flex-col gap-2 relative">
+                                <span class="bg-primary text-on-primary text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center font-label">2</span>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim mt-1">Thu hoạch mật</h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest" id="res-journey-harvest">Thu hoạch thủ công từ 05/04/2024 đến 15/04/2024. Thời tiết nhiều nắng.</p>
+                            </div>
+                            <!-- Step 3 -->
+                            <div class="bg-surface-container-low dark:bg-surface-container/10 p-5 rounded-lg border border-outline-variant/20 dark:border-outline/30 flex flex-col gap-2 relative">
+                                <span class="bg-primary text-on-primary text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center font-label">3</span>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim mt-1">Phân tích Lab</h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest" id="res-journey-lab">Chứng nhận đạt chuẩn quốc gia TCVN 12605:2019 số QA-2024-HY01.</p>
+                            </div>
+                            <!-- Step 4 -->
+                            <div class="bg-surface-container-low dark:bg-surface-container/10 p-5 rounded-lg border border-outline-variant/20 dark:border-outline/30 flex flex-col gap-2 relative">
+                                <span class="bg-primary text-on-primary text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center font-label">4</span>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim mt-1">Đóng gói sạch</h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest" id="res-journey-pack">Chiết chai thủy tinh khử trùng nhiệt tại xưởng cơ sở đóng gói.</p>
+                            </div>
+                            <!-- Step 5 -->
+                            <div class="bg-surface-container-low dark:bg-surface-container/10 p-5 rounded-lg border border-outline-variant/20 dark:border-outline/30 flex flex-col gap-2 relative">
+                                <span class="bg-primary text-on-primary text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center font-label">5</span>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim mt-1">Phân phối</h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest" id="res-journey-dist">Sản phẩm xuất xưởng, dán mã QR niêm phong chống hàng giả.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lab Analysis Results vs National Standard -->
+                    <div class="flex flex-col gap-6">
+                        <h3 class="text-xl font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                            <span class="material-symbols-outlined">biotech</span>
+                            Kết Quả Phân Tích Hóa Lý
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <!-- Bars Card -->
+                            <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border border-outline-variant/30 dark:border-outline/30 rounded-lg p-6 honey-shadow flex flex-col gap-6">
+                                <h4 class="font-bold text-sm text-on-surface-variant dark:text-surface-container-highest uppercase font-label">Chỉ tiêu hóa học thực tế</h4>
+                                
+                                <!-- Param 1: Moisture -->
+                                <div class="flex flex-col gap-2">
+                                    <div class="flex justify-between text-xs font-semibold">
+                                        <span class="text-on-surface dark:text-white">Độ ẩm (Tỷ lệ nước)</span>
+                                        <span class="text-primary dark:text-primary-fixed-dim" id="res-val-moisture">18.5%</span>
+                                    </div>
+                                    <div class="w-full bg-surface-container-high dark:bg-surface-dim h-2.5 rounded-full overflow-hidden relative">
+                                        <div class="bg-tertiary h-full rounded-full transition-all duration-1000" id="res-bar-moisture" style="width: 92.5%;"></div>
+                                        <!-- TCVN line marker (Max 20%) -->
+                                        <div class="absolute right-[0%] top-0 h-full w-0.5 bg-error" title="Giới hạn tối đa TCVN (20%)"></div>
+                                    </div>
+                                    <div class="flex justify-between text-[10px] text-outline font-label">
+                                        <span>Càng thấp càng tốt</span>
+                                        <span>Yêu cầu TCVN: &le; 20%</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Param 2: Reducing sugar -->
+                                <div class="flex flex-col gap-2">
+                                    <div class="flex justify-between text-xs font-semibold">
+                                        <span class="text-on-surface dark:text-white">Đường khử (Fructose + Glucose)</span>
+                                        <span class="text-primary dark:text-primary-fixed-dim" id="res-val-reducing">68.2%</span>
+                                    </div>
+                                    <div class="w-full bg-surface-container-high dark:bg-surface-dim h-2.5 rounded-full overflow-hidden relative">
+                                        <div class="bg-tertiary h-full rounded-full transition-all duration-1000" id="res-bar-reducing" style="width: 85.2%;"></div>
+                                    </div>
+                                    <div class="flex justify-between text-[10px] text-outline font-label">
+                                        <span>Càng cao càng nhiều dưỡng chất</span>
+                                        <span>Yêu cầu TCVN: &ge; 60%</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Param 3: Sucrose -->
+                                <div class="flex flex-col gap-2">
+                                    <div class="flex justify-between text-xs font-semibold">
+                                        <span class="text-on-surface dark:text-white">Đường Sucrose (Đường mía)</span>
+                                        <span class="text-primary dark:text-primary-fixed-dim" id="res-val-sucrose">2.1%</span>
+                                    </div>
+                                    <div class="w-full bg-surface-container-high dark:bg-surface-dim h-2.5 rounded-full overflow-hidden relative">
+                                        <div class="bg-tertiary h-full rounded-full transition-all duration-1000" id="res-bar-sucrose" style="width: 42%;"></div>
+                                    </div>
+                                    <div class="flex justify-between text-[10px] text-outline font-label">
+                                        <span>Thấp chứng minh mật hoa tự nhiên</span>
+                                        <span>Yêu cầu TCVN: &le; 5%</span>
+                                    </div>
+                                </div>
+                                
+                                <!-- Param 4: HMF -->
+                                <div class="flex flex-col gap-2">
+                                    <div class="flex justify-between text-xs font-semibold">
+                                        <span class="text-on-surface dark:text-white">Chỉ số HMF (Độ tươi mới)</span>
+                                        <span class="text-primary dark:text-primary-fixed-dim" id="res-val-hmf">12 mg/kg</span>
+                                    </div>
+                                    <div class="w-full bg-surface-container-high dark:bg-surface-dim h-2.5 rounded-full overflow-hidden relative">
+                                        <div class="bg-tertiary h-full rounded-full transition-all duration-1000" id="res-bar-hmf" style="width: 30%;"></div>
+                                    </div>
+                                    <div class="flex justify-between text-[10px] text-outline font-label">
+                                        <span>Cực kỳ thấp (độ tươi cao, không bị nấu nhiệt)</span>
+                                        <span>Yêu cầu TCVN: &le; 40 mg/kg</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Detailed Lab Card -->
+                            <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border border-outline-variant/30 dark:border-outline/30 rounded-lg p-6 honey-shadow flex flex-col gap-4">
+                                <h4 class="font-bold text-sm text-on-surface-variant dark:text-surface-container-highest uppercase font-label">Chi tiết chứng nhận kiểm nghiệm & Biểu đồ</h4>
+                                <!-- Radar Chart Canvas -->
+                                <div class="w-full aspect-square max-h-[250px] mx-auto flex justify-center items-center">
+                                    <canvas id="labRadarChart"></canvas>
+                                </div>
+                                <ul class="flex flex-col gap-3.5 text-xs text-on-surface-variant dark:text-surface-container-highest">
+                                    <li class="flex justify-between border-b border-outline-variant/20 pb-2">
+                                        <span>Cơ quan thử nghiệm:</span>
+                                        <strong class="text-on-surface dark:text-white">Trung tâm Phân tích Đo lường Chất lượng Hưng Yên</strong>
+                                    </li>
+                                    <li class="flex justify-between border-b border-outline-variant/20 pb-2">
+                                        <span>Hoạt độ Men Diastase:</span>
+                                        <strong class="text-on-surface dark:text-white" id="res-val-diastase">9.5 Schade Units (Yêu cầu &ge; 8)</strong>
+                                    </li>
+                                    <li class="flex justify-between border-b border-outline-variant/20 pb-2">
+                                        <span>Kim loại nặng (Cd, Pb, As):</span>
+                                        <strong class="text-tertiary font-bold flex items-center gap-1">
+                                            <span class="material-symbols-outlined text-[16px] fill-icon">check_circle</span>
+                                            Không phát hiện (ND)
+                                        </strong>
+                                    </li>
+                                    <li class="flex justify-between border-b border-outline-variant/20 pb-2">
+                                        <span>Dư lượng kháng sinh:</span>
+                                        <strong class="text-tertiary font-bold flex items-center gap-1">
+                                            <span class="material-symbols-outlined text-[16px] fill-icon">check_circle</span>
+                                            Không phát hiện (ND)
+                                        </strong>
+                                    </li>
+                                    <li class="flex justify-between pb-1">
+                                        <span>Kết luận ATVSTP:</span>
+                                        <strong class="text-tertiary font-bold">ĐỦ ĐIỀU KIỆN AN TOÀN</strong>
+                                    </li>
+                                </ul>
+                                <div class="bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed p-4 rounded-lg text-xs leading-relaxed mt-2 border border-tertiary/20">
+                                    <strong>Nhận xét chuyên gia:</strong> Lô mật ong hoa nhãn này khai thác đúng độ chín vít nắp sáp, có hàm lượng nước tự nhiên lý tưởng cho việc bảo quản lâu dài. Các chỉ số về đường mía Sucrose và HMF rất tốt, chứng tỏ đây là mật ong nguyên chất tươi mới tuyệt đối, không có pha trộn đường mía hay gia nhiệt chế biến lại.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Error Message (Hidden by default) -->
+                <div id="trace-error" class="hidden bg-error/10 text-error p-6 rounded-lg border border-error/20 flex items-start gap-3">
+                    <span class="material-symbols-outlined text-2xl">error</span>
+                    <div>
+                        <h4 class="font-bold text-sm">Không tìm thấy mã lô hàng</h4>
+                        <p class="text-xs mt-1 leading-relaxed">Mã lô hàng bạn nhập không tồn tại hoặc chưa được cập nhật lên hệ thống. Vui lòng kiểm tra lại mã số ghi trên nhãn chai mật ong (định dạng đúng: HY-2024-01 hoặc HY-2024-02).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION: COMPLIANCE ==================== -->
+        <section class="tab-content hidden" id="section-compliance">
+            <div class="max-w-[1000px] mx-auto px-margin-mobile py-12 md:py-16 flex flex-col gap-12">
+                <div class="text-center flex flex-col gap-4">
+                    <span class="font-label font-bold text-xs uppercase tracking-wider text-secondary">Compliance & Standards</span>
+                    <h1 class="text-4xl font-extrabold text-primary dark:text-primary-fixed-dim">Quy Trình Khép Kín & Hồ Sơ Tuân Thủ</h1>
+                    <p class="text-on-surface-variant dark:text-surface-container-highest text-base max-w-xl mx-auto">Trại ong Chú Ưng cam kết chất lượng an toàn vệ sinh thực phẩm cao nhất, tuân thủ chặt chẽ tiêu chuẩn quốc gia Việt Nam.</p>
+                </div>
+
+                <!-- National Standards Table (TCVN 12605:2019) -->
+                <div class="flex flex-col gap-6">
+                    <h3 class="text-xl font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                        <span class="material-symbols-outlined">verified</span>
+                        Bảng So Sánh Chỉ Tiêu Chất Lượng (TCVN 12605:2019)
+                    </h3>
+                    <div class="overflow-x-auto border border-outline-variant/30 dark:border-outline/30 rounded-lg honey-shadow">
+                        <table class="w-full text-left border-collapse bg-surface dark:bg-surface-container-low">
+                            <thead>
+                                <tr class="bg-surface-container-high dark:bg-surface-container border-b border-outline-variant/40 dark:border-outline/40 text-xs text-on-surface-variant dark:text-surface-container-highest font-label uppercase font-bold">
+                                    <th class="p-4">Chỉ tiêu hóa lý</th>
+                                    <th class="p-4">Yêu cầu TCVN 12605:2019</th>
+                                    <th class="p-4">Cam kết của Chú Ưng</th>
+                                    <th class="p-4">Ý nghĩa đối với khách hàng</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-xs text-on-surface-variant dark:text-surface-container-highest divide-y divide-outline-variant/20 dark:divide-outline/20">
+                                <tr>
+                                    <td class="p-4 font-bold text-on-surface dark:text-white">Độ ẩm (Tỷ lệ nước)</td>
+                                    <td class="p-4">&le; 20%</td>
+                                    <td class="p-4 text-tertiary font-bold">&le; 19.5% (đạt 18.5% - 19.2%)</td>
+                                    <td class="p-4 leading-relaxed">Giúp mật ong ổn định tự nhiên, không lên men chua hay đóng nấm mốc. Không cần chất bảo quản nhân tạo.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-on-surface dark:text-white">Đường khử (Fructose + Glucose)</td>
+                                    <td class="p-4">&ge; 60%</td>
+                                    <td class="p-4 text-tertiary font-bold">&ge; 65% (đạt 66% - 69%)</td>
+                                    <td class="p-4 leading-relaxed">Chỉ số dưỡng chất cốt lõi của mật ong, cung cấp năng lượng sạch nhanh cho tế bào cơ thể.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-on-surface dark:text-white">Đường Sucrose (Đường mía)</td>
+                                    <td class="p-4">&le; 5%</td>
+                                    <td class="p-4 text-tertiary font-bold">&le; 2.5% (đạt 1.5% - 2.4%)</td>
+                                    <td class="p-4 leading-relaxed">Xác minh ong hoàn toàn hút mật hoa nhãn tự nhiên, không bị cho ăn đường mía trong kỳ lấy mật.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-on-surface dark:text-white">Chỉ số HMF (Độ tươi mới)</td>
+                                    <td class="p-4">&le; 40 mg/kg</td>
+                                    <td class="p-4 text-tertiary font-bold">10 - 15 mg/kg (cực kỳ tốt)</td>
+                                    <td class="p-4 leading-relaxed">Đo mức độ tươi mới. Mật đun sôi hoặc lưu kho lâu năm sẽ có chỉ số HMF vọt cao, làm mất enzym sinh học tốt.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-on-surface dark:text-white">Hoạt độ Men Diastase</td>
+                                    <td class="p-4">&ge; 8 Schade units</td>
+                                    <td class="p-4 text-tertiary font-bold">8.5 - 10 Schade units</td>
+                                    <td class="p-4 leading-relaxed">Chỉ ra sự tồn tại của các enzym tiêu hóa tự nhiên có lợi từ dịch ong tiết ra.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Process Section (Dynamic 7-Step Timeline) -->
+                <div class="flex flex-col gap-6">
+                    <h3 class="text-xl font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                        <span class="material-symbols-outlined">assignment_turned_in</span>
+                        Hành Trình 7 Bước Tạo Ra Từng Giọt Mật
+                    </h3>
+                    
+                    <div class="relative border-l border-outline-variant/30 pl-6 flex flex-col gap-6 ml-4" id="process-timeline-container">
+                        <!-- Dynamic timeline steps loaded from manifest will be rendered here -->
+                    </div>
+                </div>
+
+                <!-- Certifications Showroom -->
+                <div class="flex flex-col gap-6">
+                    <h3 class="text-xl font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                        <span class="material-symbols-outlined">military_tech</span>
+                        Hồ Sơ Chứng Nhận An Toàn Thực Phẩm
+                    </h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Cert 1 Card -->
+                        <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border border-outline-variant/30 dark:border-outline/30 rounded-lg p-6 honey-shadow flex items-start gap-4 cursor-pointer hover:border-primary transition-all" onclick="openCertificateLightbox('VietGAP Beekeeping Certificate')">
+                            <span class="material-symbols-outlined text-4xl text-tertiary">workspace_premium</span>
+                            <div>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim">Chứng nhận Cơ sở đủ điều kiện VSATTP</h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest mt-1">Số: 58/2023/ATTP-HY</p>
+                                <p class="text-[10px] text-outline mt-1 font-label uppercase">Cơ quan cấp: Sở NN & PTNT Tỉnh Hưng Yên</p>
+                                <span class="text-xs text-secondary dark:text-inverse-primary font-bold inline-flex items-center gap-0.5 mt-2 hover:underline">
+                                    <span class="material-symbols-outlined text-sm">visibility</span> Xem giấy chứng nhận
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Cert 2 Card -->
+                        <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border border-outline-variant/30 dark:border-outline/30 rounded-lg p-6 honey-shadow flex items-start gap-4 cursor-pointer hover:border-primary transition-all" onclick="openCertificateLightbox('ATVSTP Certificate')">
+                            <span class="material-symbols-outlined text-4xl text-tertiary">gavel</span>
+                            <div>
+                                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim">Tiêu chuẩn thực hành Nuôi ong VietGAP</h4>
+                                <p class="text-xs text-on-surface-variant dark:text-surface-container-highest mt-1">Mã: VG-Beekeeping-2023-08</p>
+                                <p class="text-[10px] text-outline mt-1 font-label uppercase">Quy chuẩn chăn nuôi an toàn sinh học</p>
+                                <span class="text-xs text-secondary dark:text-inverse-primary font-bold inline-flex items-center gap-0.5 mt-2 hover:underline">
+                                    <span class="material-symbols-outlined text-sm">visibility</span> Xem chi tiết quy chuẩn
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION: GALLERY ==================== -->
+        <section class="tab-content hidden" id="section-gallery">
+            <div class="max-w-[1200px] mx-auto px-margin-mobile py-12 md:py-16 flex flex-col gap-10">
+                <div class="text-center flex flex-col gap-4">
+                    <span class="font-label font-bold text-xs uppercase tracking-wider text-secondary">Media Room</span>
+                    <h1 class="text-4xl font-extrabold text-primary dark:text-primary-fixed-dim">Thư Viện Ảnh & Video Trực Quan</h1>
+                    <p class="text-on-surface-variant dark:text-surface-container-highest text-base max-w-xl mx-auto">Tổng hợp tư liệu thực tế sống động nhất — từ vườn nhãn, trại ong, quy trình khai thác đến sản phẩm đóng chai tại Khoái Châu, Hưng Yên.</p>
+                    <div class="flex items-center justify-center gap-6 text-xs text-on-surface-variant dark:text-surface-container-highest font-label">
+                        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-secondary">videocam</span> 6 Video</span>
+                        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-tertiary">image</span> 8 Hình ảnh</span>
+                    </div>
+                </div>
+                
+                <!-- Media Gallery Filters -->
+                <div class="flex justify-center gap-2 flex-wrap" id="gallery-filter-buttons">
+                    <button onclick="filterGallery('all')" class="bg-primary text-on-primary font-bold text-xs px-4 py-2 rounded-full shadow-sm hover:scale-105 active:scale-95 transition-all flex items-center gap-1" id="btn-gal-all">
+                        <span class="material-symbols-outlined text-[16px]">grid_view</span> Tất cả
+                    </button>
+                    <button onclick="filterGallery('video')" class="bg-surface dark:bg-surface-container border border-outline-variant/50 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs px-4 py-2 rounded-full hover:border-primary transition-all flex items-center gap-1" id="btn-gal-video">
+                        <span class="material-symbols-outlined text-[16px]">videocam</span> Video Clips
+                    </button>
+                    <button onclick="filterGallery('honeycomb')" class="bg-surface dark:bg-surface-container border border-outline-variant/50 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs px-4 py-2 rounded-full hover:border-primary transition-all flex items-center gap-1" id="btn-gal-honeycomb">
+                        <span class="material-symbols-outlined text-[16px]">hive</span> Cầu mật chín
+                    </button>
+                    <button onclick="filterGallery('harvest')" class="bg-surface dark:bg-surface-container border border-outline-variant/50 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs px-4 py-2 rounded-full hover:border-primary transition-all flex items-center gap-1" id="btn-gal-harvest">
+                        <span class="material-symbols-outlined text-[16px]">reorder</span> Thu hoạch
+                    </button>
+                    <button onclick="filterGallery('beekeeper')" class="bg-surface dark:bg-surface-container border border-outline-variant/50 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs px-4 py-2 rounded-full hover:border-primary transition-all flex items-center gap-1" id="btn-gal-beekeeper">
+                        <span class="material-symbols-outlined text-[16px]">yard</span> Tại nguồn
+                    </button>
+                    <button onclick="filterGallery('product')" class="bg-surface dark:bg-surface-container border border-outline-variant/50 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs px-4 py-2 rounded-full hover:border-primary transition-all flex items-center gap-1" id="btn-gal-product">
+                        <span class="material-symbols-outlined text-[16px]">shopping_bag</span> Thành phẩm
+                    </button>
+                    <button onclick="filterGallery('knowledge')" class="bg-surface dark:bg-surface-container border border-outline-variant/50 text-on-surface-variant dark:text-surface-container-highest font-bold text-xs px-4 py-2 rounded-full hover:border-primary transition-all flex items-center gap-1" id="btn-gal-knowledge">
+                        <span class="material-symbols-outlined text-[16px]">menu_book</span> Kiến thức
+                    </button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="masonry-grid w-full" id="gallery-grid">
+                    <!-- Dynamic items rendered from media-manifest.json -->
+                </div>
+
+                <!-- Gallery Stats Bar -->
+                <div class="bg-surface-container-low dark:bg-surface-container/20 rounded-lg border border-outline-variant/20 p-4 flex flex-wrap items-center justify-center gap-6 text-xs text-on-surface-variant dark:text-surface-container-highest font-label">
+                    <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-primary">photo_library</span> <strong class="text-on-surface dark:text-white">14</strong> tư liệu trực quan</span>
+                    <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-secondary">location_on</span> Quay tại <strong class="text-on-surface dark:text-white">Khoái Châu, Hưng Yên</strong></span>
+                    <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-tertiary">verified</span> <strong class="text-on-surface dark:text-white">100%</strong> ghi hình thực tế</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== SECTION: PRODUCTS ==================== -->
+        <section class="tab-content hidden" id="section-products">
+            <div class="max-w-[1200px] mx-auto px-margin-mobile py-12 md:py-16 flex flex-col gap-10">
+                <div class="text-center flex flex-col gap-4">
+                    <span class="font-label font-bold text-xs uppercase tracking-wider text-secondary">Premium Honey Store</span>
+                    <h1 class="text-4xl font-extrabold text-primary dark:text-primary-fixed-dim">Sản Phẩm Mật Ong Chú Ưng</h1>
+                    <p class="text-on-surface-variant dark:text-surface-container-highest text-base max-w-xl mx-auto">Đặt hàng sản phẩm mật ong nhãn lồng Hưng Yên 100% nguyên chất chính hãng để bảo vệ sức khỏe cho cả gia đình.</p>
+                </div>
+                
+                <!-- Taste Profiler Quiz -->
+                <div class="bg-surface-container-low dark:bg-surface-container/20 p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow max-w-[800px] mx-auto w-full flex flex-col gap-4">
+                    <h3 class="text-lg font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                        <span class="material-symbols-outlined">quiz</span>
+                        Trắc Nghiệm Khẩu Vị & Nhu Cầu
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold text-on-surface-variant dark:text-surface-container-highest">1. Bạn mua mật ong để làm gì?</label>
+                            <select id="quiz-purpose" class="w-full bg-surface dark:bg-surface-dim border border-outline-variant rounded py-2 px-3 text-sm text-on-surface dark:text-white focus:outline-none focus:border-secondary transition-colors cursor-pointer">
+                                <option value="" disabled selected>-- Chọn nhu cầu --</option>
+                                <option value="health">Bồi bổ sức khỏe / Trị ho</option>
+                                <option value="drink">Pha trà / Pha chế đồ uống</option>
+                                <option value="cook">Nấu ăn / Làm bánh</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold text-on-surface-variant dark:text-surface-container-highest">2. Bạn thích vị mật như thế nào?</label>
+                            <select id="quiz-taste" class="w-full bg-surface dark:bg-surface-dim border border-outline-variant rounded py-2 px-3 text-sm text-on-surface dark:text-white focus:outline-none focus:border-secondary transition-colors cursor-pointer">
+                                <option value="" disabled selected>-- Chọn khẩu vị --</option>
+                                <option value="rich">Ngọt đậm đà, hương thơm mạnh</option>
+                                <option value="light">Ngọt thanh, dịu nhẹ</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button onclick="submitTasteQuiz()" class="bg-secondary text-on-secondary font-bold text-sm px-6 py-2.5 rounded hover:bg-secondary-container hover:text-on-secondary-container transition-all shadow-sm self-start mt-2">Phân Tích Kết Quả</button>
+                    <div id="quiz-result"></div>
+                </div>
+
+                <!-- Testimonials Section -->
+                <div class="bg-surface-container-low dark:bg-surface-container/20 p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow max-w-[800px] mx-auto w-full flex flex-col gap-6 overflow-hidden relative">
+                    <h3 class="text-lg font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                        <span class="material-symbols-outlined">reviews</span>
+                        Khách Hàng Nói Về Mật Ong Chú Ưng
+                    </h3>
+                    
+                    <div class="relative w-full h-[140px] md:h-[120px] overflow-hidden">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide absolute inset-0 flex flex-col gap-2.5 transition-all duration-500 opacity-100 transform translate-x-0" id="testi-slide-0">
+                            <div class="flex items-center gap-1 text-[#f2a900]">
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                            </div>
+                            <p class="text-xs md:text-sm text-on-surface-variant dark:text-surface-container-highest italic">
+                                "Mật ong nhãn thơm nồng đặc trưng, vị ngọt thanh mát chứ không gắt như mật pha đường. Cả nhà mình đều dùng pha nước ấm uống sáng."
+                            </p>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-outline">— Chị Mai Anh (Hà Nội)</span>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide absolute inset-0 flex flex-col gap-2.5 transition-all duration-500 opacity-0 transform translate-x-full" id="testi-slide-1">
+                            <div class="flex items-center gap-1 text-[#f2a900]">
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                            </div>
+                            <p class="text-xs md:text-sm text-on-surface-variant dark:text-surface-container-highest italic">
+                                "Mình mua làm combo quà tặng đối tác, bao bì thiết kế rất sang trọng và có mã QR truy xuất đầy đủ chứng chỉ kiểm nghiệm. Rất yên tâm!"
+                            </p>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-outline">— Anh Minh Hoàng (Hải Phòng)</span>
+                        </div>
+                        
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide absolute inset-0 flex flex-col gap-2.5 transition-all duration-500 opacity-0 transform translate-x-full" id="testi-slide-2">
+                            <div class="flex items-center gap-1 text-[#f2a900]">
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                            </div>
+                            <p class="text-xs md:text-sm text-on-surface-variant dark:text-surface-container-highest italic">
+                                "Là người gốc Hưng Yên, tôi xác nhận đây chuẩn vị mật ong nhãn nguyên chất quê mình. Mật chín vít sáp quay ly tâm nên cực sánh đặc."
+                            </p>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-outline">— Cô Tuyết Lan (Khoái Châu, Hưng Yên)</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Dots Indicator -->
+                    <div class="flex justify-center gap-2 mt-2" id="testimonial-dots">
+                        <button onclick="setTestimonial(0)" class="w-2 h-2 rounded-full bg-primary transition-all" id="testi-dot-0" aria-label="Đánh giá 1"></button>
+                        <button onclick="setTestimonial(1)" class="w-2 h-2 rounded-full bg-outline-variant/50 transition-all" id="testi-dot-1" aria-label="Đánh giá 2"></button>
+                        <button onclick="setTestimonial(2)" class="w-2 h-2 rounded-full bg-outline-variant/50 transition-all" id="testi-dot-2" aria-label="Đánh giá 3"></button>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Product 1 -->
+                    <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border border-outline-variant/30 dark:border-outline/30 rounded-lg overflow-hidden honey-shadow hover:-translate-y-1 transition-all duration-300 flex flex-col h-full tilt-card relative"><div class="product-ribbon ribbon-new">Mới Vắt</div>
+                        <div class="w-full h-64 relative bg-surface-container overflow-hidden group">
+                            <img id="product-img-350" alt="Hũ thủy tinh mật ong 350ml" class="w-full h-full object-cover transition-opacity duration-300" src="./assets/images/z7934580344535_6bf190a18e4fd13114821c679960ce88.jpg" loading="lazy"/>
+                            <span class="absolute top-4 left-4 bg-tertiary text-on-tertiary font-label font-bold text-[10px] px-2.5 py-1 rounded z-10">Mật Hoa Nhãn</span>
+                            <!-- Image Switch Dots -->
+                            <div class="absolute bottom-3 right-3 flex gap-1.5 z-10">
+                                <button onclick="switchProductImg('350', './assets/images/z7934580344535_6bf190a18e4fd13114821c679960ce88.jpg', 0)" class="w-2 h-2 rounded-full bg-primary border border-primary select-prod-dot-350 transition-all" aria-label="Xem ảnh 1"></button>
+                                <button onclick="switchProductImg('350', './assets/images/z7934929440485_76e91373594de70c3f753f08b91b9a31.jpg', 1)" class="w-2 h-2 rounded-full bg-white/70 border border-outline select-prod-dot-350 transition-all" aria-label="Xem ảnh 2"></button>
+                            </div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow gap-4">
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-bold text-lg text-primary dark:text-primary-fixed-dim">Hũ Thủy Tinh Tiêu Chuẩn 350ml</h3>
+                                <div class="flex flex-col gap-0.5 mt-1">
+                                    <div class="flex items-center text-[10px] text-[#f2a900]">
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="text-on-surface-variant dark:text-surface-container-highest ml-1 font-bold">(99+)</span>
+                                    </div>
+                                    <div class="text-[11px] font-label font-semibold text-secondary dark:text-inverse-primary bg-secondary-container/20 px-2 py-0.5 rounded w-fit mt-1 border border-secondary-container/30">HSD: 24 Tháng</div>
+                                </div>
+                                <div class="flex flex-col items-end">
+                                    <span class="font-bold text-lg text-secondary dark:text-inverse-primary">250.000đ</span>
+                                    <span class="text-[9px] text-on-surface-variant/70 dark:text-surface-container-highest/70">~71.400đ/100ml</span>
+                                    <span class="inline-flex items-center gap-1 text-[9px] text-green-600 dark:text-green-400 font-semibold mt-1"><span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>Còn hàng</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                                Dung tích vừa vặn dùng thử hoặc làm quà biếu nhỏ. Hũ thủy tinh cao cấp, nắp thiếc có màng seal chống rò rỉ, bảo quản mật luôn tươi mới.
+                            </p>
+                            <ul class="text-[10px] text-on-surface-variant/80 dark:text-surface-container-highest/80 flex flex-col gap-1 border-t border-outline-variant/10 pt-2">
+                                <li><strong>Mã lô:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                                <li><strong>Ngày khai thác:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                                <li><strong>Ngày đóng chai:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                            </ul>
+                            <div class="flex items-center justify-between border-t border-outline-variant/20 pt-4 mt-auto">
+                                <div class="flex items-center border border-outline-variant/50 rounded overflow-hidden">
+                                    <button onclick="changeQty('qty-350', -1)" class="px-2.5 py-1 text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container font-bold">-</button>
+                                    <span id="qty-350" class="px-4 py-1 font-label text-xs font-semibold">1</span>
+                                    <button onclick="changeQty('qty-350', 1)" class="px-2.5 py-1 text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container font-bold">+</button>
+                                </div>
+                                <button onclick="addToCart('Hũ 350ml', 250000, 'qty-350')" class="btn-premium-cart text-white font-bold text-xs px-5 py-3 rounded-full flex items-center gap-2 shadow-md w-full justify-center group">
+                                    <span class="material-symbols-outlined text-sm cart-icon-slide">shopping_cart</span> Thêm vào giỏ
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 (Featured) -->
+                    <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border-2 border-primary rounded-lg overflow-hidden honey-shadow hover:-translate-y-1 transition-all duration-300 flex flex-col h-full relative">
+                        <div class="product-ribbon ribbon-bestseller">Bán Chạy</div>
+                        <div class="w-full h-64 relative bg-surface-container overflow-hidden group">
+                            <img id="product-img-500" alt="Chai mật ong 500ml" class="w-full h-full object-cover transition-opacity duration-300" src="./assets/images/z7934580349842_7eb8d1ac5337375cf54455c99053134a.jpg" loading="lazy"/>
+                            <span class="absolute top-4 left-4 bg-tertiary text-on-tertiary font-label font-bold text-[10px] px-2.5 py-1 rounded z-10">Mật Hoa Nhãn</span>
+                            <!-- Image Switch Dots -->
+                            <div class="absolute bottom-3 right-3 flex gap-1.5 z-10">
+                                <button onclick="switchProductImg('500', './assets/images/z7934580349842_7eb8d1ac5337375cf54455c99053134a.jpg', 0)" class="w-2 h-2 rounded-full bg-primary border border-primary select-prod-dot-500 transition-all" aria-label="Xem ảnh 1"></button>
+                                <button onclick="switchProductImg('500', './assets/images/z7934911151732_4596fb2e7ccbda272ca95195555cbe18.jpg', 1)" class="w-2 h-2 rounded-full bg-white/70 border border-outline select-prod-dot-500 transition-all" aria-label="Xem ảnh 2"></button>
+                            </div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow gap-4">
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-bold text-lg text-primary dark:text-primary-fixed-dim">Chai Thủy Tinh Gia Đình 500ml</h3>
+                                <div class="flex flex-col gap-0.5 mt-1">
+                                    <div class="flex items-center text-[10px] text-[#f2a900]">
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="text-on-surface-variant dark:text-surface-container-highest ml-1 font-bold">(99+)</span>
+                                    </div>
+                                    <div class="text-[11px] font-label font-semibold text-secondary dark:text-inverse-primary bg-secondary-container/20 px-2 py-0.5 rounded w-fit mt-1 border border-secondary-container/30">HSD: 24 Tháng</div>
+                                </div>
+                                <div class="flex flex-col items-end">
+                                    <span class="font-bold text-lg text-secondary dark:text-inverse-primary">350.000đ</span>
+                                    <span class="text-[9px] text-on-surface-variant/70 dark:text-surface-container-highest/70">~70.000đ/100ml</span>
+                                    <span class="inline-flex items-center gap-1 text-[9px] text-green-600 dark:text-green-400 font-semibold mt-1"><span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>Còn hàng</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                                Dung tích tiết kiệm phù hợp cho nhu cầu sử dụng hàng ngày của gia đình: pha nước ấm buổi sáng, ngâm chanh đào, tẩm ướp món ăn.
+                            </p>
+                            <ul class="text-[10px] text-on-surface-variant/80 dark:text-surface-container-highest/80 flex flex-col gap-1 border-t border-outline-variant/10 pt-2">
+                                <li><strong>Mã lô:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                                <li><strong>Ngày khai thác:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                                <li><strong>Ngày đóng chai:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                            </ul>
+                            <div class="flex items-center justify-between border-t border-outline-variant/20 pt-4 mt-auto">
+                                <div class="flex items-center border border-outline-variant/50 rounded overflow-hidden">
+                                    <button onclick="changeQty('qty-500', -1)" class="px-2.5 py-1 text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container font-bold">-</button>
+                                    <span id="qty-500" class="px-4 py-1 font-label text-xs font-semibold">1</span>
+                                    <button onclick="changeQty('qty-500', 1)" class="px-2.5 py-1 text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container font-bold">+</button>
+                                </div>
+                                <button onclick="addToCart('Chai 500ml', 350000, 'qty-500')" class="btn-premium-cart text-white font-bold text-xs px-5 py-3 rounded-full flex items-center gap-2 shadow-md w-full justify-center group">
+                                    <span class="material-symbols-outlined text-sm cart-icon-slide">shopping_cart</span> Thêm vào giỏ
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div data-aos="fade-up" class="bg-surface dark:bg-surface-container-low border border-outline-variant/30 dark:border-outline/30 rounded-lg overflow-hidden honey-shadow hover:-translate-y-1 transition-all duration-300 flex flex-col h-full tilt-card relative"><div class="product-ribbon ribbon-bestseller" style="background:#fd8a3e">Premium</div>
+                        <div class="w-full h-64 relative bg-surface-container overflow-hidden group">
+                            <img id="product-img-combo" alt="Combo quà tặng mật ong Chú Ưng" class="w-full h-full object-cover transition-opacity duration-300" src="./assets/images/ai_premium_gift.png" loading="lazy"/>
+                            <span class="absolute top-4 left-4 bg-tertiary text-on-tertiary font-label font-bold text-[10px] px-2.5 py-1 rounded z-10">Hộp Quà Tặng</span>
+                            <!-- Image Switch Dots -->
+                            <div class="absolute bottom-3 right-3 flex gap-1.5 z-10">
+                                <button onclick="switchProductImg('combo', './assets/images/ai_premium_gift.png', 0)" class="w-2 h-2 rounded-full bg-primary border border-primary select-prod-dot-combo transition-all" aria-label="Xem ảnh 1"></button>
+                                <button onclick="switchProductImg('combo', './assets/images/z7934925853295_599d12fd680daf5db0946e17c28079e3.jpg', 1)" class="w-2 h-2 rounded-full bg-white/70 border border-outline select-prod-dot-combo transition-all" aria-label="Xem ảnh 2"></button>
+                            </div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow gap-4">
+                            <div class="flex justify-between items-start">
+                                <h3 class="font-bold text-lg text-primary dark:text-primary-fixed-dim">Combo Quà Tặng Sức Khỏe Hạng Sang</h3>
+                                <div class="flex flex-col gap-0.5 mt-1">
+                                    <div class="flex items-center text-[10px] text-[#f2a900]">
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="material-symbols-outlined text-sm fill-icon">star</span>
+                                        <span class="text-on-surface-variant dark:text-surface-container-highest ml-1 font-bold">(99+)</span>
+                                    </div>
+                                    <div class="text-[11px] font-label font-semibold text-secondary dark:text-inverse-primary bg-secondary-container/20 px-2 py-0.5 rounded w-fit mt-1 border border-secondary-container/30">HSD: 24 Tháng</div>
+                                </div>
+                                <div class="flex flex-col items-end">
+                                    <span class="font-bold text-lg text-secondary dark:text-inverse-primary">680.000đ</span>
+                                    <span class="text-[9px] text-on-surface-variant/70 dark:text-surface-container-highest/70">~97.100đ/100ml</span>
+                                    <span class="inline-flex items-center gap-1 text-[9px] text-green-600 dark:text-green-400 font-semibold mt-1"><span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>Còn hàng</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-on-surface-variant dark:text-surface-container-highest leading-relaxed flex-grow">
+                                Gồm 2 hũ mật ong nhãn 350ml và một muỗng múc mật bằng gỗ dừa tự nhiên, đựng trong hộp quà Kraft dập kim loại ép nhũ sang trọng, tinh tế.
+                            </p>
+                            <ul class="text-[10px] text-on-surface-variant/80 dark:text-surface-container-highest/80 flex flex-col gap-1 border-t border-outline-variant/10 pt-2">
+                                <li><strong>Mã lô:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                                <li><strong>Ngày khai thác:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                                <li><strong>Ngày đóng chai:</strong> <span class="text-secondary dark:text-inverse-primary font-semibold">Xem trên tem truy xuất</span></li>
+                            </ul>
+                            <div class="flex items-center justify-between border-t border-outline-variant/20 pt-4 mt-auto">
+                                <div class="flex items-center border border-outline-variant/50 rounded overflow-hidden">
+                                    <button onclick="changeQty('qty-combo', -1)" class="px-2.5 py-1 text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container font-bold">-</button>
+                                    <span id="qty-combo" class="px-4 py-1 font-label text-xs font-semibold">1</span>
+                                    <button onclick="changeQty('qty-combo', 1)" class="px-2.5 py-1 text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container font-bold">+</button>
+                                </div>
+                                <button onclick="addToCart('Combo Quà Tặng', 680000, 'qty-combo')" class="btn-premium-cart text-white font-bold text-xs px-5 py-3 rounded-full flex items-center gap-2 shadow-md w-full justify-center group">
+                                    <span class="material-symbols-outlined text-sm cart-icon-slide">shopping_cart</span> Thêm vào giỏ
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Comparison Table -->
+                <div data-aos="fade-up" class="bg-surface-container-low dark:bg-surface-container/20 p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow mt-8">
+                    <h3 class="text-lg font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2 mb-6">
+                        <span class="material-symbols-outlined text-secondary">compare_arrows</span>
+                        So Sánh Chi Tiết Các Dòng Sản Phẩm
+                    </h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs md:text-sm">
+                            <thead>
+                                <tr class="border-b border-outline-variant/30 text-primary dark:text-primary-fixed-dim">
+                                    <th class="py-3 px-4 font-bold">Tiêu chí</th>
+                                    <th class="py-3 px-4 font-bold text-center">Hũ Tiêu Chuẩn 350ml</th>
+                                    <th class="py-3 px-4 font-bold text-center bg-primary-container/10 dark:bg-primary/10 rounded-t-lg">Chai Gia Đình 500ml</th>
+                                    <th class="py-3 px-4 font-bold text-center">Combo Quà Tặng Hạng Sang</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-outline-variant/20 text-on-surface-variant dark:text-surface-container-highest">
+                                <tr>
+                                    <td class="py-3.5 px-4 font-semibold text-primary dark:text-primary-fixed-dim">Dung tích</td>
+                                    <td class="py-3.5 px-4 text-center">350ml</td>
+                                    <td class="py-3.5 px-4 text-center font-bold bg-primary-container/10 dark:bg-primary/10">500ml</td>
+                                    <td class="py-3.5 px-4 text-center">700ml (2 x 350ml)</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3.5 px-4 font-semibold text-primary dark:text-primary-fixed-dim">Giá bán</td>
+                                    <td class="py-3.5 px-4 text-center">250.000đ</td>
+                                    <td class="py-3.5 px-4 text-center font-bold bg-primary-container/10 dark:bg-primary/10 text-secondary dark:text-inverse-primary">350.000đ</td>
+                                    <td class="py-3.5 px-4 text-center">680.000đ</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3.5 px-4 font-semibold text-primary dark:text-primary-fixed-dim">Đơn giá quy đổi</td>
+                                    <td class="py-3.5 px-4 text-center text-[11px]">~71.400đ / 100ml</td>
+                                    <td class="py-3.5 px-4 text-center font-bold bg-primary-container/10 dark:bg-primary/10 text-[11px] text-tertiary">70.000đ / 100ml <br/><span class="text-[9px] font-normal text-secondary">(Tiết kiệm nhất)</span></td>
+                                    <td class="py-3.5 px-4 text-center text-[11px]">~97.100đ / 100ml <br/><span class="text-[9px] font-normal">(Gồm phụ kiện & hộp)</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3.5 px-4 font-semibold text-primary dark:text-primary-fixed-dim">Bao bì & Chai chứa</td>
+                                    <td class="py-3.5 px-4 text-center">Hũ thủy tinh lục giác, nắp thiếc seal vàng</td>
+                                    <td class="py-3.5 px-4 text-center bg-primary-container/10 dark:bg-primary/10">Chai thủy tinh dáng cao, nắp bần phong cách</td>
+                                    <td class="py-3.5 px-4 text-center">2 Hũ thủy tinh đặt trong hộp giấy cứng ép kim</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3.5 px-4 font-semibold text-primary dark:text-primary-fixed-dim">Phụ kiện kèm</td>
+                                    <td class="py-3.5 px-4 text-center">Không kèm</td>
+                                    <td class="py-3.5 px-4 text-center bg-primary-container/10 dark:bg-primary/10">Không kèm</td>
+                                    <td class="py-3.5 px-4 text-center">Muỗng múc mật bằng gỗ dừa Bến Tre cao cấp</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3.5 px-4 font-semibold text-primary dark:text-primary-fixed-dim">Nhu cầu phù hợp</td>
+                                    <td class="py-3.5 px-4 text-center">Dùng thử, cá nhân, gia đình ít người</td>
+                                    <td class="py-3.5 px-4 text-center font-bold bg-primary-container/10 dark:bg-primary/10">Sử dụng hàng ngày cho cả gia đình, làm bánh, pha chế</td>
+                                    <td class="py-3.5 px-4 text-center">Quà tặng biếu đối tác, dịp Lễ Tết, thăm hỏi sức khỏe</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Commitments & Crystallization Info Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12 pt-12 border-t border-outline-variant/30">
+                <!-- Commitments Card -->
+                <div data-aos="fade-up" class="bg-surface-container-low dark:bg-surface-container/20 p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow flex flex-col gap-4">
+                    <h3 class="text-lg font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                        <span class="material-symbols-outlined text-secondary fill-icon">verified_user</span>
+                        Cam Kết Chất Lượng Vàng
+                    </h3>
+                    <p class="text-xs text-on-surface-variant dark:text-surface-container-highest">Chúng tôi bảo vệ uy tín thương hiệu Chú Ưng bằng những cam kết tuyệt đối về chất lượng:</p>
+                    <ul class="flex flex-col gap-2.5 text-xs text-on-surface-variant dark:text-surface-container-highest">
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                            <span><strong>100% mật ong nguyên chất</strong> từ hoa nhãn Hưng Yên.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                            <span><strong>Không pha đường</strong> hay bất kỳ chất tạo ngọt nào.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                            <span><strong>Không chất bảo quản</strong>, an toàn cho cả gia đình.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                            <span><strong>Không hương liệu</strong>, giữ nguyên mùi thơm đặc trưng của nhãn chín.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                            <span><strong>Thu hoạch tự nhiên theo mùa hoa</strong> hoa nhãn duy nhất trong năm.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                            <span><strong>Đóng chai tại nguồn</strong> tại Khoái Châu, Hưng Yên.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+                            <span><strong>Truy xuất nguồn gốc minh bạch</strong> qua tem QR duy nhất.</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Crystallization Card -->
+                <div data-aos="fade-up" data-aos-delay="100" class="bg-surface-container-low dark:bg-surface-container/20 p-6 md:p-8 rounded-lg border border-outline-variant/30 dark:border-outline/30 honey-shadow flex flex-col gap-4">
+                    <h3 class="text-lg font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2">
+                        <span class="material-symbols-outlined text-secondary fill-icon">science</span>
+                        Đặc Điểm Tự Nhiên & Hiện Tượng Kết Tinh
+                    </h3>
+                    <div class="flex flex-col gap-3 text-xs text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                        <p>
+                            Mật ong nguyên chất có chứa lượng đường tự nhiên rất cao (Glucose và Fructose) và hàm lượng nước thấp (dưới 20%). Tùy thuộc vào mùa hoa nhãn thu hoạch và điều kiện thời tiết tự nhiên, mật ong nguyên chất có thể thay đổi nhẹ về màu sắc (từ vàng tươi đến vàng óng đậm).
+                        </p>
+                        <div class="bg-primary/5 dark:bg-primary-container/5 border-l-2 border-primary p-3 rounded-r text-[11px] flex flex-col gap-1.5">
+                            <strong class="text-primary dark:text-primary-fixed-dim">Giải thích khoa học về hiện tượng kết tinh (lắng đường):</strong>
+                            <p>
+                                Sau một thời gian bảo quản hoặc khi nhiệt độ môi trường xuống thấp (dưới 18°C), Glucose trong mật ong nguyên chất dễ bị tách nước tạo thành tinh thể mịn. Đây là <strong>đặc tính vật lý tự nhiên hoàn toàn bình thường</strong> của mật ong nguyên chất. Hiện tượng này chứng minh mật ong không bị pha đường mía và không bị xử lý nhiệt làm mất men (enzym) có lợi.
+                            </p>
+                        </div>
+                        <p>
+                            💡 <strong>Mẹo nhỏ:</strong> Nếu mật bị kết tinh, chỉ cần ngâm hũ mật vào nước ấm (40°C - 50°C) trong 15-20 phút, các tinh thể đường sẽ tan chảy tự nhiên và mật sẽ lỏng lại như cũ mà không ảnh hưởng đến chất lượng.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION: GLOBAL USAGE & CARE (Merged) ==================== -->
+        <section data-aos="fade-up" id="section-global-usage" class="py-16 px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto border-t border-outline-variant/20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="flex flex-col gap-6">
+                    <span class="font-label font-bold text-xs uppercase tracking-wider text-secondary">Usage & Care</span>
+                    <h2 class="text-3xl font-bold text-primary dark:text-primary-fixed-dim">Hướng Dẫn Sử Dụng & Bảo Quản Mật Ong</h2>
+                    <p class="text-sm text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                        Mật ong hoa nhãn nguyên chất là một vị thuốc quý từ thiên nhiên. Để bảo toàn tối đa lượng enzym tự nhiên và dinh dưỡng, hãy tham khảo cẩm nang hướng dẫn sử dụng và bảo quản chuẩn xác từ Vườn Ong Chú Ưng.
+                    </p>
+                    <div class="flex flex-col gap-3.5 text-xs text-on-surface-variant dark:text-surface-container-highest">
+                        <div class="flex gap-3 items-start">
+                            <span class="material-symbols-outlined text-secondary fill-icon">local_cafe</span>
+                            <div>
+                                <strong>Pha nước ấm uống sáng:</strong> Dùng 1-2 thìa cafe mật pha với 150ml nước ấm (khoảng 40°C). Tránh pha nước sôi vì sẽ làm phân hủy các enzym hữu ích.
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-start">
+                            <span class="material-symbols-outlined text-secondary fill-icon">thermostat</span>
+                            <div>
+                                <strong>Điều kiện bảo quản:</strong> Bảo quản mật ong ở nơi thoáng mát, khô ráo, nhiệt độ lý tưởng từ 21°C - 26°C. Không bảo quản trong tủ lạnh vì nhiệt độ thấp sẽ đẩy nhanh hiện tượng kết tinh tự nhiên.
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-start">
+                            <span class="material-symbols-outlined text-secondary fill-icon">hourglass_empty</span>
+                            <div>
+                                <strong>Hạn sử dụng khuyên dùng:</strong> Sử dụng tốt nhất trong vòng 24 tháng kể từ ngày đóng chai để đảm bảo hương vị thơm ngon và hàm lượng HMF ở mức thấp an toàn.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative w-full rounded-lg overflow-hidden honey-shadow border border-outline-variant/30 dark:border-outline/30 flex justify-center bg-white p-2">
+                    <img alt="Cẩm nang hướng dẫn sử dụng mật ong nhãn" class="max-h-[500px] object-contain w-full cursor-pointer hover:scale-[1.01] transition-transform duration-300" src="./assets/images/z7939128479073_e81af4d55ffaf9059d18827736ecc5c5.jpg" loading="lazy" onclick="openProcessMedia('image_z7939128479073_e81af4d55ffaf9059d18827736ecc5c5')"/>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-surface-container-highest dark:bg-surface-container/20 border-t border-outline-variant/30 mt-16 py-12 px-margin-mobile md:px-margin-desktop text-on-surface-variant dark:text-surface-container-highest text-xs">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+            <div class="flex flex-col gap-4">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim text-2xl fill-icon">hive</span>
+                    <span class="font-bold text-sm text-primary dark:text-primary-fixed-dim">Mật Ong Chú Ưng Hưng Yên</span>
+                </div>
+                <p class="leading-relaxed">
+                    Khai thác mật ong nhãn nguyên chất đạt chuẩn vệ sinh an toàn thực phẩm. Trực thuộc hộ nuôi ong truyền thống Chú Ưng tại Khoái Châu, Hưng Yên.
+                </p>
+                <div class="flex items-center gap-3">
+                    <span class="bg-tertiary-container/30 text-tertiary dark:text-tertiary-fixed text-[10px] font-bold px-2 py-1 rounded">VietGAP Beekeeping</span>
+                    <span class="bg-tertiary-container/30 text-tertiary dark:text-tertiary-fixed text-[10px] font-bold px-2 py-1 rounded">100% Purity</span>
+                </div>
+            </div>
+            
+            <div class="flex flex-col gap-3">
+                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim font-label uppercase">Liên kết nhanh</h4>
+                <a href="#home" class="hover:text-primary transition-colors">Trang Chủ</a>
+                <a href="#story" class="hover:text-primary transition-colors">Câu Chuyện</a>
+                <a href="#traceability" class="hover:text-primary transition-colors">Truy Xuất Nguồn Gốc</a>
+                <a href="#compliance" class="hover:text-primary transition-colors">Quy Trình & Tuân Thủ</a>
+            </div>
+            
+            <div class="flex flex-col gap-3">
+                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim font-label uppercase">Chính sách cam kết</h4>
+                <a href="#compliance" class="hover:text-primary transition-colors">Cam kết nguyên chất 100%</a>
+                <a href="#compliance" class="hover:text-primary transition-colors">Đổi trả nếu phát hiện tạp chất</a>
+                <a href="#compliance" class="hover:text-primary transition-colors">Giao hàng tận nơi toàn quốc</a>
+            </div>
+            
+            <div class="flex flex-col gap-3">
+                <h4 class="font-bold text-sm text-primary dark:text-primary-fixed-dim font-label uppercase">Liên hệ trực tiếp</h4>
+                <p class="flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-sm text-secondary">location_on</span>
+                    Địa chỉ: Khoái Châu, Hưng Yên (Chi tiết đang cập nhật)
+                </p>
+                <p class="flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-sm text-secondary">call</span>
+                    Hotline tư vấn: Đang cập nhật (Chờ cung cấp)
+                </p>
+                <p class="flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-sm text-secondary">mail</span>
+                    Email: Đang cập nhật (Chờ cung cấp)
+                </p>
+            </div>
+        </div>
+        
+        <div class="max-w-[1440px] mx-auto border-t border-outline-variant/30 pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] text-outline">
+            <p>© 2026 Mật Ong Chú Ưng Hưng Yên. Bản quyền website đã được bảo hộ.</p>
+            <div class="flex gap-4">
+                <span>Tiêu chuẩn quốc gia TCVN 12605:2019</span>
+                <span>ATVSTP Số: 58/2023/ATTP-HY</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SIDEBAR SHOPPING CART DRAWER (Simulated) ==================== -->
+    <div id="sidebar-cart-overlay" class="hidden fixed inset-0 z-40 bg-black/50 backdrop-blur-sm transition-opacity" onclick="toggleCartDrawer(false)"></div>
+    <div id="sidebar-cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" class="fixed top-0 right-0 z-50 h-full w-[360px] max-w-full bg-surface dark:bg-surface-dim border-l border-outline-variant/30 dark:border-outline/30 honey-shadow cart-drawer-transition translate-x-full flex flex-col">
+        <!-- Header -->
+        <div class="p-4 border-b border-outline-variant/30 dark:border-outline/30 flex justify-between items-center bg-surface-container-low dark:bg-surface-container">
+            <h3 id="cart-drawer-title" class="font-bold text-sm text-primary dark:text-primary-fixed-dim uppercase font-label flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-xl">shopping_basket</span>
+                Giỏ Hàng Của Bạn
+            </h3>
+            <button onclick="toggleCartDrawer(false)" class="text-on-surface-variant dark:text-surface-container-highest hover:text-error p-1 rounded-full hover:bg-surface-container transition-all">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+        </div>
+        
+        <!-- Cart Items (Scrollable) -->
+        <div class="flex-grow p-4 overflow-y-auto flex flex-col gap-1" id="drawer-cart-items">
+            <!-- Items dynamically generated -->
+        </div>
+        
+        <!-- Promo & Summary -->
+        <div class="p-4 border-t border-outline-variant/30 dark:border-outline/30 bg-surface-container-low dark:bg-surface-container flex flex-col gap-3">
+            <!-- Promo Code Input -->
+            <div class="flex gap-2">
+                <input type="text" id="input-promo-code" placeholder="Mã giảm giá CHUUNG10" class="flex-grow bg-surface dark:bg-surface-dim border border-outline-variant/50 rounded px-2.5 py-1 text-xs text-on-surface dark:text-white focus:outline-none uppercase font-label"/>
+                <button onclick="applyPromoCode()" class="bg-primary text-on-primary font-bold text-xs px-4 py-1.5 rounded hover:bg-primary-container transition-all">Áp dụng</button>
+            </div>
+            
+            <div class="flex flex-col gap-2 text-xs text-on-surface-variant dark:text-surface-container-highest font-label">
+                <div class="flex justify-between">
+                    <span>Tạm tính:</span>
+                    <span id="drawer-subtotal" class="font-semibold text-on-surface dark:text-white">0đ</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Giảm giá:</span>
+                    <span id="drawer-discount" class="font-semibold text-tertiary">0đ</span>
+                </div>
+            </div>
+            
+            <div class="flex justify-between items-center font-bold text-sm border-t border-outline-variant/20 pt-2 text-primary dark:text-primary-fixed-dim">
+                <span>Tổng thanh toán:</span>
+                <span id="drawer-total" class="text-lg text-secondary dark:text-inverse-primary">0đ</span>
+            </div>
+            
+            <div class="flex gap-2 mt-2">
+                <button onclick="clearCart()" class="w-1/3 border border-outline text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container-low font-bold text-[10px] py-2.5 rounded transition-all">Xóa giỏ</button>
+                <button onclick="openCheckoutModal()" class="w-2/3 bg-primary text-on-primary font-bold text-[10px] py-2.5 rounded hover:bg-primary-container hover:text-on-primary-container transition-all shadow-md">Thanh toán đơn</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== DIALOG/LIGHTBOX: CERTIFICATE / IMAGE ==================== -->
+    <div id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" class="hidden fixed inset-0 z-50 bg-on-surface/60 backdrop-blur-md flex items-center justify-center p-4 transition-all duration-300">
+        <div class="bg-surface dark:bg-surface-dim rounded-lg max-w-[650px] w-full border border-outline-variant/50 honey-shadow overflow-hidden relative flex flex-col">
+            <!-- Modal Header -->
+            <div class="p-4 border-b border-outline-variant/30 flex justify-between items-center">
+                <h3 class="font-bold text-sm text-primary dark:text-primary-fixed-dim" id="lightbox-title">Giấy chứng nhận chất lượng</h3>
+                <button onclick="closeLightbox()" class="text-on-surface-variant hover:text-error p-1 rounded-full hover:bg-surface-container transition-all">
+                    <span class="material-symbols-outlined text-2xl">close</span>
+                </button>
+            </div>
+            <!-- Modal Body (Image/Video view) -->
+            <div class="p-6 flex items-center justify-center bg-surface-container-low dark:bg-surface-container/50 max-h-[70vh] overflow-y-auto">
+                <div id="lightbox-image-container" class="w-full">
+                    <img id="lightbox-img" src="" alt="Chứng chỉ" class="max-h-[50vh] mx-auto object-contain rounded border border-outline-variant/30 shadow-md"/>
+                    
+                    <!-- Fallback certificate visual report if path is mockup -->
+                    <div id="lightbox-certificate-visual" class="hidden w-full bg-white border border-outline-variant/40 rounded p-6 font-label text-xs text-on-surface flex flex-col gap-4 shadow-sm">
+                        <div class="text-center border-b border-outline-variant/40 pb-4">
+                            <h2 class="font-bold text-sm uppercase text-primary tracking-wide">CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</h2>
+                            <p class="font-semibold text-[10px]">Độc lập - Tự do - Hạnh phúc</p>
+                            <div class="w-16 h-0.5 bg-primary mx-auto mt-2"></div>
+                        </div>
+                        <div class="flex justify-between text-[10px] text-outline font-semibold">
+                            <span>Mã số: ATVSTP-2023/HY</span>
+                            <span>Hưng Yên, ngày 18 tháng 08 năm 2023</span>
+                        </div>
+                        <div class="text-center my-2 flex flex-col gap-1">
+                            <h1 class="text-sm font-bold text-primary uppercase">GIẤY CHỨNG NHẬN</h1>
+                            <h2 class="text-xs font-semibold text-secondary">CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN VỆ SINH THỰC PHẨM</h2>
+                        </div>
+                        <div class="flex flex-col gap-2 leading-relaxed">
+                            <p><strong>Tên cơ sở:</strong> Cơ sở Nuôi ong & Đóng gói Mật Ong Chú Ưng</p>
+                            <p><strong>Đại diện:</strong> Ông Nguyễn Văn Ưng (Chú Ưng)</p>
+                            <p><strong>Địa chỉ sản xuất:</strong> Xã Hàm Tử, Huyện Khoái Châu, Tỉnh Hưng Yên</p>
+                            <p><strong>Ngành nghề:</strong> Thu hoạch, sơ chế và đóng gói mật ong tự nhiên</p>
+                            <p><strong>Quyết định cấp số:</strong> 58/2023/ATTP-HY của Sở Nông nghiệp & Phát triển Nông thôn Tỉnh Hưng Yên.</p>
+                        </div>
+                        <div class="border-t border-outline-variant/30 pt-4 mt-2 flex justify-between items-center text-[10px] text-outline">
+                            <span>Hiệu lực đến: 18/08/2026</span>
+                            <div class="text-center">
+                                <p class="font-bold text-on-surface uppercase">SỞ NN & PTNT TỈNH HƯNG YÊN</p>
+                                <p class="italic text-[9px] mt-0.5">(Đã ký đóng dấu đỏ)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal Footer -->
+            <div class="p-4 border-t border-outline-variant/30 bg-surface-container dark:bg-surface-container-high flex justify-between items-center">
+                <!-- Slideshow Controls -->
+                <div id="lightbox-slideshow-controls" class="flex items-center gap-6 text-on-surface-variant dark:text-surface-container-highest text-xs font-semibold">
+                    <button onclick="navigateSlideshow(-1)" class="flex items-center gap-0.5 hover:text-primary transition-all">
+                        <span class="material-symbols-outlined text-sm">chevron_left</span> Trước
+                    </button>
+                    <span class="text-[9px] font-label font-bold text-outline uppercase">Album Slideshow</span>
+                    <button onclick="navigateSlideshow(1)" class="flex items-center gap-0.5 hover:text-primary transition-all">
+                        Sau <span class="material-symbols-outlined text-sm">chevron_right</span>
+                    </button>
+                </div>
+                
+                <div class="flex gap-2">
+                    <button onclick="closeLightbox()" class="bg-outline text-on-surface-variant dark:text-surface-container-highest font-bold text-xs px-4 py-2 rounded hover:bg-surface-container-high transition-all">Đóng lại</button>
+                    <button onclick="printCert()" class="bg-primary text-on-primary font-bold text-xs px-4 py-2 rounded hover:bg-primary-container transition-all flex items-center gap-1">
+                        <span class="material-symbols-outlined text-sm">print</span> In chứng nhận
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== CAMERA QR SCANNER MODAL (Simulated) ==================== -->
+    <div id="qr-scanner-modal" role="dialog" aria-modal="true" aria-labelledby="qr-scanner-title" class="hidden fixed inset-0 z-50 bg-on-surface/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-surface dark:bg-surface-container-low rounded-lg max-w-[420px] w-full border border-outline-variant/50 honey-shadow overflow-hidden relative flex flex-col">
+            <!-- Header -->
+            <div class="p-4 border-b border-outline-variant/30 flex justify-between items-center">
+                <h3 id="qr-scanner-title" class="font-bold text-sm text-primary dark:text-primary-fixed-dim">Quét QR Cảm Biến Giả Lập</h3>
+                <button onclick="closeQRScanner()" class="text-on-surface-variant hover:text-error p-1 rounded-full hover:bg-surface-container transition-all">
+                    <span class="material-symbols-outlined text-2xl">close</span>
+                </button>
+            </div>
+            
+            <!-- Camera Viewport (Laser scanner line animation) -->
+            <div class="p-4 bg-black flex items-center justify-center relative aspect-square overflow-hidden">
+                <!-- Laser line -->
+                <div class="absolute left-0 right-0 h-1 bg-red-600 shadow-[0_0_10px_rgba(220,38,38,0.8)] qr-laser z-10"></div>
+                
+                <!-- Scan frame -->
+                <div class="border-4 border-dashed border-secondary w-60 h-60 rounded-lg flex items-center justify-center relative z-0 opacity-85">
+                    <span class="material-symbols-outlined text-white text-7xl fill-icon animate-pulse">qr_code_2</span>
+                </div>
+                
+                <!-- Animated dots -->
+                <div class="absolute inset-0 bg-[radial-gradient(#ffffff_0.8px,transparent_0.8px)] [background-size:16px_16px] opacity-15"></div>
+            </div>
+            
+            <!-- Status Footer -->
+            <div class="p-4 bg-surface-container dark:bg-surface-container text-xs text-center font-semibold text-on-surface-variant dark:text-surface-container-highest" id="qr-scanner-status">
+                Đang chờ kết nối camera cảm biến...
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MULTI-STEP CHECKOUT MODAL ==================== -->
+    <div id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" class="hidden fixed inset-0 z-50 bg-on-surface/60 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-surface dark:bg-surface-container-low rounded-lg max-w-[650px] w-full border border-outline-variant/50 honey-shadow overflow-hidden relative flex flex-col max-h-[90vh]">
+            <!-- Header -->
+            <div class="p-4 border-b border-outline-variant/30 flex justify-between items-center bg-surface-container-low dark:bg-surface-container">
+                <h3 id="checkout-title" class="font-bold text-sm text-primary dark:text-primary-fixed-dim uppercase font-label">Thanh Toán Đơn Hàng</h3>
+                <button onclick="closeCheckoutModal()" class="text-on-surface-variant dark:text-surface-container-highest hover:text-error p-1 rounded-full hover:bg-surface-container transition-all">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            
+            <!-- Step 1: Input Info & Payment -->
+            <div class="p-6 overflow-y-auto flex flex-col gap-6" id="checkout-step-1">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Delivery Info Form -->
+                    <div class="flex flex-col gap-4">
+                        <h4 class="font-bold text-xs text-primary dark:text-primary-fixed-dim uppercase font-label border-b border-outline-variant/20 pb-2">Thông tin giao hàng</h4>
+                        
+                        <div class="flex flex-col gap-1.5">
+                           <label class="text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest font-label">Họ và tên người nhận</label>
+                           <input type="text" id="checkout-name" placeholder="Ví dụ: Nguyễn Văn A" class="bg-surface dark:bg-surface-dim border border-outline-variant rounded py-2 px-3 text-xs focus:outline-none focus:border-secondary dark:text-white"/>
+                        </div>
+                        
+                        <div class="flex flex-col gap-1.5">
+                           <label class="text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest font-label">Số điện thoại</label>
+                           <input type="tel" id="checkout-phone" placeholder="Ví dụ: 0987654321" class="bg-surface dark:bg-surface-dim border border-outline-variant rounded py-2 px-3 text-xs focus:outline-none focus:border-secondary dark:text-white"/>
+                        </div>
+                        
+                        <div class="flex flex-col gap-1.5">
+                           <label class="text-[10px] font-bold text-on-surface-variant dark:text-surface-container-highest font-label">Địa chỉ giao hàng</label>
+                           <textarea id="checkout-address" rows="3" placeholder="Số nhà, đường, xã, huyện, tỉnh..." class="bg-surface dark:bg-surface-dim border border-outline-variant rounded py-2 px-3 text-xs focus:outline-none focus:border-secondary dark:text-white"></textarea>
+                        </div>
+                    </div>
+                    
+                    <!-- Payment Method Selector -->
+                    <div class="flex flex-col gap-4">
+                        <h4 class="font-bold text-xs text-primary dark:text-primary-fixed-dim uppercase font-label border-b border-outline-variant/20 pb-2">Phương thức thanh toán</h4>
+                        
+                        <div class="flex flex-col gap-3">
+                            <label class="flex items-center gap-3 border border-outline-variant/40 dark:border-outline/30 p-3 rounded cursor-pointer hover:bg-surface-container-low dark:hover:bg-surface-container/20 transition-all">
+                                <input type="radio" name="payment-method" value="cod" checked onchange="handlePaymentMethodChange()" class="text-secondary focus:ring-secondary"/>
+                                <span class="flex flex-col">
+                                    <strong class="text-xs text-primary dark:text-primary-fixed-dim">COD (Thanh toán khi nhận)</strong>
+                                    <span class="text-[10px] text-on-surface-variant dark:text-surface-container-highest">Trả tiền mặt trực tiếp cho bưu tá khi nhận hàng.</span>
+                                </span>
+                            </label>
+                            
+                            <label class="flex items-center gap-3 border border-outline-variant/40 dark:border-outline/30 p-3 rounded cursor-pointer hover:bg-surface-container-low dark:hover:bg-surface-container/20 transition-all">
+                                <input type="radio" name="payment-method" value="bank" onchange="handlePaymentMethodChange()" class="text-secondary focus:ring-secondary"/>
+                                <span class="flex flex-col">
+                                    <strong class="text-xs text-primary dark:text-primary-fixed-dim">Chuyển khoản VietQR</strong>
+                                    <span class="text-[10px] text-on-surface-variant dark:text-surface-container-highest">Quét VietQR qua app Ngân hàng để thanh toán tự động.</span>
+                                </span>
+                            </label>
+                        </div>
+                        
+                        <!-- VietQR Area -->
+                        <div id="payment-qr-area" class="hidden bg-surface-container-low dark:bg-surface-container/20 border border-outline-variant/30 dark:border-outline/30 p-4 rounded flex flex-col items-center gap-3 text-center">
+                            <p class="text-[10px] font-semibold text-secondary dark:text-inverse-primary">Mã VietQR Thanh Toán Đơn Hàng</p>
+                            <img id="vietqr-image" src="" alt="VietQR" class="w-36 h-36 object-contain rounded border border-outline-variant/40 bg-white p-2 shadow-sm"/>
+                            <div class="text-[10px] text-on-surface-variant dark:text-surface-container-highest leading-relaxed">
+                                <p>Số tài khoản: <strong>101872134522</strong> (Vietinbank)</p>
+                                <p>Chủ tài khoản: <strong>NGUYEN VAN UNG</strong></p>
+                                <p>Số tiền: <strong id="vietqr-amount" class="text-secondary dark:text-inverse-primary">0đ</strong></p>
+                                <p>Nội dung CK: <strong id="vietqr-memo" class="bg-surface dark:bg-surface-dim px-2 py-0.5 rounded font-label text-primary dark:text-primary-fixed-dim font-bold">CHUUNG_xxxxxx</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Price Summary -->
+                <div class="border-t border-outline-variant/30 dark:border-outline/30 pt-4 flex flex-col gap-2 text-xs font-label text-on-surface-variant dark:text-surface-container-highest">
+                    <div class="flex justify-between">
+                        <span>Tạm tính:</span>
+                        <span id="checkout-summary-subtotal" class="font-semibold text-on-surface dark:text-white">0đ</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Giảm giá:</span>
+                        <span id="checkout-summary-discount" class="font-semibold text-tertiary">0đ</span>
+                    </div>
+                    <div class="flex justify-between text-sm font-bold text-primary dark:text-primary-fixed-dim border-t border-outline-variant/20 dark:border-outline/20 pt-2">
+                        <span>Tổng thanh toán:</span>
+                        <span id="checkout-summary-total" class="text-secondary dark:text-inverse-primary">0đ</span>
+                    </div>
+                </div>
+                
+                <!-- Actions -->
+                <div class="flex justify-end gap-3 mt-2">
+                    <button onclick="closeCheckoutModal()" class="border border-outline text-on-surface-variant dark:text-surface-container-highest hover:bg-surface-container-low font-bold text-xs px-6 py-2.5 rounded transition-all">Quay lại</button>
+                    <button onclick="submitCheckoutOrder()" class="bg-primary text-on-primary font-bold text-xs px-8 py-2.5 rounded hover:bg-primary-container transition-all shadow-md">Xác nhận đặt hàng</button>
+                </div>
+            </div>
+            
+            <!-- Step 2: Success & Order Tracker -->
+            <div class="p-6 overflow-y-auto flex flex-col gap-6 hidden" id="checkout-step-2">
+                <div class="text-center flex flex-col items-center gap-2">
+                    <span class="material-symbols-outlined text-tertiary text-5xl fill-icon">check_circle</span>
+                    <h2 class="text-2xl font-bold text-primary dark:text-primary-fixed-dim">Đặt Hàng Thành Công!</h2>
+                    <p class="text-xs text-on-surface-variant dark:text-surface-container-highest">Cảm ơn bạn đã lựa chọn Mật Ong Chú Ưng. Mã đơn hàng của bạn là <strong id="success-order-id" class="text-secondary">CU-xxxxxx</strong>.</p>
+                </div>
+                
+                <!-- Invoice Details -->
+                <div class="bg-surface-container-low dark:bg-surface-container/20 p-5 rounded-lg border border-outline-variant/20 dark:border-outline/30 flex flex-col gap-3 text-xs leading-relaxed text-on-surface-variant dark:text-surface-container-highest">
+                    <h4 class="font-bold text-primary dark:text-primary-fixed-dim font-label uppercase text-[10px]">Tóm tắt đơn nhận hàng</h4>
+                    <p><strong>Người nhận:</strong> <span id="success-name" class="text-on-surface dark:text-white font-semibold">A</span></p>
+                    <p><strong>Số điện thoại:</strong> <span id="success-phone" class="text-on-surface dark:text-white font-semibold">098</span></p>
+                    <p><strong>Địa chỉ giao:</strong> <span id="success-address" class="text-on-surface dark:text-white font-semibold">Hà Nội</span></p>
+                    <p><strong>Hình thức toán:</strong> <span id="success-payment" class="text-on-surface dark:text-white font-semibold">COD</span></p>
+                    <p class="border-t border-outline-variant/20 pt-2 text-sm text-primary dark:text-primary-fixed-dim"><strong>Tổng tiền đơn:</strong> <strong id="success-total" class="text-secondary dark:text-inverse-primary font-bold">0đ</strong></p>
+                </div>
+                
+                <!-- Order Tracker (Progress bar) -->
+                <div class="flex flex-col gap-4 border-t border-outline-variant/20 dark:border-outline/30 pt-4">
+                    <h4 class="font-bold text-xs text-primary dark:text-primary-fixed-dim uppercase font-label">Hành trình đơn hàng mô phỏng</h4>
+                    
+                    <div class="relative py-4">
+                        <!-- Track line background -->
+                        <div class="absolute left-6 right-6 top-[28px] h-1 bg-outline-variant/40 dark:bg-outline/30 z-0"></div>
+                        <!-- Track line fill -->
+                        <div id="tracker-progress-bar" class="absolute left-6 top-[28px] h-1 bg-tertiary z-0 transition-all duration-1000" style="width: 0%;"></div>
+                        
+                        <div class="grid grid-cols-4 relative z-10 text-center text-[9px] font-semibold text-outline">
+                            <!-- Step 1 -->
+                            <div class="flex flex-col items-center gap-1.5 text-tertiary" id="tracker-step-1">
+                                <span class="w-6 h-6 rounded-full bg-surface dark:bg-surface-dim border-2 border-tertiary flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-tertiary fill-icon text-sm">check_circle</span>
+                                </span>
+                                <span class="max-w-[70px] leading-tight">Đã nhận đơn</span>
+                            </div>
+                            <!-- Step 2 -->
+                            <div class="flex flex-col items-center gap-1.5" id="tracker-step-2">
+                                <span class="w-6 h-6 rounded-full bg-surface dark:bg-surface-dim border-2 border-outline-variant flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-outline text-sm" id="tracker-step-2-icon">inventory</span>
+                                </span>
+                                <span class="max-w-[70px] leading-tight">Đang đóng gói</span>
+                            </div>
+                            <!-- Step 3 -->
+                            <div class="flex flex-col items-center gap-1.5" id="tracker-step-3">
+                                <span class="w-6 h-6 rounded-full bg-surface dark:bg-surface-dim border-2 border-outline-variant flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-outline text-sm" id="tracker-step-3-icon">local_shipping</span>
+                                </span>
+                                <span class="max-w-[70px] leading-tight">Đang vận chuyển</span>
+                            </div>
+                            <!-- Step 4 -->
+                            <div class="flex flex-col items-center gap-1.5" id="tracker-step-4">
+                                <span class="w-6 h-6 rounded-full bg-surface dark:bg-surface-dim border-2 border-outline-variant flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-outline text-sm" id="tracker-step-4-icon">home_pin</span>
+                                </span>
+                                <span class="max-w-[70px] leading-tight">Giao thành công</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Close Action -->
+                <div class="flex justify-center mt-2">
+                    <button onclick="closeCheckoutModal()" class="bg-primary text-on-primary font-bold text-xs px-10 py-3 rounded hover:bg-primary-container transition-all shadow-md">Đóng và quay lại cửa hàng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to custom external script file -->
+    <script src="js/app.js"></script>
+
+    <script src="js/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100,
+      });
+      
+      // Pollen generator
+      const pollenContainer = document.getElementById('pollen-container');
+      if (pollenContainer) {
+          for (let i = 0; i < 40; i++) {
+              let pollen = document.createElement('div');
+              pollen.className = 'pollen';
+              pollen.style.left = Math.random() * 100 + 'vw';
+              pollen.style.animationDuration = (Math.random() * 15 + 10) + 's';
+              pollen.style.animationDelay = (Math.random() * 5) + 's';
+              pollenContainer.appendChild(pollen);
+          }
+      }
+    </script>
+
+</body>
+</html>

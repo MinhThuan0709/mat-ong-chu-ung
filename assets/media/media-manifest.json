@@ -1,0 +1,716 @@
+[
+  {
+    "id": "video_7934508879278",
+    "type": "video",
+    "src": "./assets/videos/7934508879278.mp4",
+    "poster": "./assets/images/z7934929439183_c470f9f01af5c1f009fcfce50949a4e2.jpg",
+    "title": "Quy trình khai thác mật ong ly tâm",
+    "description": "Ghi hình thực tế quy trình quay mật chín bằng máy quay ly tâm inox 304 hợp vệ sinh.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "order": 1
+  },
+  {
+    "id": "video_7934519431933",
+    "type": "video",
+    "src": "./assets/videos/7934519431933.mp4",
+    "poster": "./assets/images/z7934929452430_4e17b69d29332b14592c3ef2c80ed211.jpg",
+    "title": "Đàn ong thợ lấy mật hoa nhãn",
+    "description": "Thước phim cận cảnh hàng ngàn chú ong thợ chăm chỉ đi kiếm mật ngọt từ hoa nhãn Hưng Yên.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "order": 2
+  },
+  {
+    "id": "video_7934523474522",
+    "type": "video",
+    "src": "./assets/videos/7934523474522.mp4",
+    "poster": "./assets/images/z7934929439224_70f6afc5e1d7544336ce67500ebb7239.jpg",
+    "title": "Quy trình lọc mật ong tự nhiên",
+    "description": "Mật ong thô sau khi quay được dẫn qua hệ thống lưới lọc siêu mịn lắng cặn cơ học.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "order": 3
+  },
+  {
+    "id": "video_7934580167481",
+    "type": "video",
+    "src": "./assets/videos/7934580167481.mp4",
+    "poster": "./assets/images/z7934925863518_814bf559f90930aacb3be1aa6af32566.jpg",
+    "title": "Cắt nắp sáp mật chín",
+    "description": "Thao tác gạt sáp vít nắp sáp bằng dao chuyên dụng trước khi đưa cầu ong vào máy quay mật.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "order": 4
+  },
+  {
+    "id": "video_7934926523391",
+    "type": "video",
+    "src": "./assets/videos/7934926523391.mp4",
+    "poster": "./assets/images/z7934925905971_47b9c49ceebb23a8d199795d7de908ce.jpg",
+    "title": "Ong mật bám trên bề mặt cầu sáp",
+    "description": "Tư liệu thực tế ghi lại hoạt động thường nhật của đàn ong mật trong thùng nuôi.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "order": 5
+  },
+  {
+    "id": "video_7934930368912",
+    "type": "video",
+    "src": "./assets/videos/7934930368912.mp4",
+    "poster": "./assets/images/z7934925855756_b6fc1c24d7b94b57e239d005e736d75f.jpg",
+    "title": "Chú Ưng kiểm tra cầu ong mật",
+    "description": "Người nuôi ong trực tiếp nhấc cầu kiểm tra lượng mật chín và tình hình nhộng ong.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "order": 6
+  },
+  {
+    "id": "video_7934930421037",
+    "type": "video",
+    "src": "./assets/videos/7934930421037.mp4",
+    "poster": "./assets/images/z7934925863648_0e498de68546dde0b9497545d501eb25.jpg",
+    "title": "Chăm sóc cầu ong chín lồng nhãn",
+    "description": "Tư liệu kiểm tra sức khỏe tổ ong thụ phấn dưới bóng mát tán cây nhãn lồng.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "order": 7
+  },
+  {
+    "id": "video_7934931792591",
+    "type": "video",
+    "src": "./assets/videos/7934931792591.mp4",
+    "poster": "./assets/images/z7934580349842_7eb8d1ac5337375cf54455c99053134a.jpg",
+    "title": "Đóng gói và dán tem truy xuất nguồn gốc",
+    "description": "Công đoạn đóng chai thủy tinh vô trùng khép kín và dán tem chống hàng giả QR Code.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "order": 8
+  },
+  {
+    "id": "video_7934932369284",
+    "type": "video",
+    "src": "./assets/videos/7934932369284.mp4",
+    "poster": "./assets/images/z7934929452309_661d016f7326323944e4e7c6092414b4.jpg",
+    "title": "Đàn ong thợ lấy mật nhãn Hưng Yên",
+    "description": "Hoạt động lấy mật nhãn của ong thợ vào những ngày thời tiết ấm áp nhiều nắng.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "order": 9
+  },
+  {
+    "id": "video_7934933813574",
+    "type": "video",
+    "src": "./assets/videos/7934933813574.mp4",
+    "poster": "./assets/images/z7934929440485_76e91373594de70c3f753f08b91b9a31.jpg",
+    "title": "Dòng mật ong nhãn chín rót sánh mịn",
+    "description": "Video thực tế kiểm nghiệm độ sánh đặc, thơm dịu nguyên chất của giọt mật Chú Ưng.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "order": 10
+  },
+  {
+    "id": "video_7934953418773",
+    "type": "video",
+    "src": "./assets/videos/7934953418773.mp4",
+    "poster": "./assets/images/z7934929517957_ed39e35611563a868d4a6b2cfa159e5d.jpg",
+    "title": "Kiểm tra tổ ong thụ phấn hoa nhãn",
+    "description": "Video tư liệu công đoạn nhấc cầu ong thăm khám sức khỏe tổ ong đắp sáp.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "order": 11
+  },
+  {
+    "id": "image_ai_beekeeper",
+    "type": "image",
+    "src": "./assets/images/ai_beekeeper.png",
+    "title": "Minh họa: Vườn ong Chú Ưng Hưng Yên",
+    "description": "Hình ảnh minh họa nghệ thuật về nghề nuôi ong truyền thống Hưng Yên bên tán nhãn xanh.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "story",
+    "featured": true,
+    "is_ai": true,
+    "order": 12
+  },
+  {
+    "id": "image_ai_hero",
+    "type": "image",
+    "src": "./assets/images/ai_hero.png",
+    "title": "Minh họa: Giọt mật nhãn rực rỡ",
+    "description": "Hình ảnh minh họa nghệ thuật thể hiện dòng mật ong nhãn lồng vàng tươi rói bên hoa nhãn xuân.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": true,
+    "order": 13
+  },
+  {
+    "id": "image_ai_premium_gift",
+    "type": "image",
+    "src": "./assets/images/ai_premium_gift.png",
+    "title": "Minh họa: Combo hộp quà tặng sức khỏe",
+    "description": "Hình ảnh thiết kế minh họa cho bộ sản phẩm hộp quà tặng sang trọng Mật Ong Chú Ưng.",
+    "tags": [
+      "product"
+    ],
+    "section": "product",
+    "featured": true,
+    "is_ai": true,
+    "order": 14
+  },
+  {
+    "id": "image_z7934505371694_279f881ebd3a9408422ca1aaa6c747bd",
+    "type": "image",
+    "src": "./assets/images/z7934505371694_279f881ebd3a9408422ca1aaa6c747bd.jpg",
+    "title": "Kiểm tra trọng lượng hũ mật 500ml",
+    "description": "Đóng chai định lượng và kiểm soát chất lượng kỹ càng hũ mật nhãn cao cấp Chú Ưng.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 15
+  },
+  {
+    "id": "image_z7934580344535_6bf190a18e4fd13114821c679960ce88",
+    "type": "image",
+    "src": "./assets/images/z7934580344535_6bf190a18e4fd13114821c679960ce88.jpg",
+    "title": "Mẫu hũ thủy tinh tiêu chuẩn 350ml",
+    "description": "Sản phẩm mật ong hoa nhãn Chú Ưng hũ thủy tinh lục giác dán tem niêm phong đẹp mắt.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 16
+  },
+  {
+    "id": "image_z7934580349842_7eb8d1ac5337375cf54455c99053134a",
+    "type": "image",
+    "src": "./assets/images/z7934580349842_7eb8d1ac5337375cf54455c99053134a.jpg",
+    "title": "Trưng bày sản phẩm Mật Ong Chú Ưng",
+    "description": "Combo chai 500ml và hũ 350ml mật ong hoa nhãn Hưng Yên nguyên chất sang trọng.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 17
+  },
+  {
+    "id": "image_z7934911151732_4596fb2e7ccbda272ca95195555cbe18",
+    "type": "image",
+    "src": "./assets/images/z7934911151732_4596fb2e7ccbda272ca95195555cbe18.jpg",
+    "title": "Chai mật ong thủy tinh tròn 500ml",
+    "description": "Sản phẩm đóng chai 500ml tiện lợi cho gia đình sử dụng pha chế hàng ngày.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 18
+  },
+  {
+    "id": "image_z7934925853295_599d12fd680daf5db0946e17c28079e3",
+    "type": "image",
+    "src": "./assets/images/z7934925853295_599d12fd680daf5db0946e17c28079e3.jpg",
+    "title": "Mật ong nhãn Chú Ưng đóng chai thủy tinh",
+    "description": "Bộ chai thủy tinh mật ong hoa nhãn hoàn thiện nhãn niêm phong QR truy xuất nguồn gốc.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 19
+  },
+  {
+    "id": "image_z7934925855756_b6fc1c24d7b94b57e239d005e736d75f",
+    "type": "image",
+    "src": "./assets/images/z7934925855756_b6fc1c24d7b94b57e239d005e736d75f.jpg",
+    "title": "Vườn ong liên kết Đông Kết, Khoái Châu",
+    "description": "Trại ong chăn thả dưới bóng râm tán cây nhãn cổ thụ bạt ngàn Hưng Yên.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 20
+  },
+  {
+    "id": "image_z7934925855866_25a21e39c84f2031a37b9b676f598385",
+    "type": "image",
+    "src": "./assets/images/z7934925855866_25a21e39c84f2031a37b9b676f598385.jpg",
+    "title": "Thao tác gạt nắp sáp cầu ong mật",
+    "description": "Kỹ thuật cắt nắp sáp vít kín để mật thoát ra khi đưa vào quay ly tâm.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 21
+  },
+  {
+    "id": "image_z7934925855887_a3a33da5a8e30775d0c897fc526a36e4",
+    "type": "image",
+    "src": "./assets/images/z7934925855887_a3a33da5a8e30775d0c897fc526a36e4.jpg",
+    "title": "Cầu mật chín sáp vít nắp đều đặn",
+    "description": "Bánh tổ sáp đắp mật chín vàng ruộm căng tròn mật chất lượng cao.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 22
+  },
+  {
+    "id": "image_z7934925863518_814bf559f90930aacb3be1aa6af32566",
+    "type": "image",
+    "src": "./assets/images/z7934925863518_814bf559f90930aacb3be1aa6af32566.jpg",
+    "title": "Dao cắt nắp sáp bồn ly tâm",
+    "description": "Cận cảnh công đoạn dùng dao khía cắt nắp sáp cầu ong mật trước khi đưa vào bồn quay.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 23
+  },
+  {
+    "id": "image_z7934925863613_3aed77ccbd753bf06a1a26852bf9d0ac",
+    "type": "image",
+    "src": "./assets/images/z7934925863613_3aed77ccbd753bf06a1a26852bf9d0ac.jpg",
+    "title": "Cận cảnh bề mặt bánh tổ ong chín sáp",
+    "description": "Cầu ong đầy ắp mật chín ngọt đã vít nắp hoàn toàn đạt chất lượng VietGAP.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 24
+  },
+  {
+    "id": "image_z7934925863648_0e498de68546dde0b9497545d501eb25",
+    "type": "image",
+    "src": "./assets/images/z7934925863648_0e498de68546dde0b9497545d501eb25.jpg",
+    "title": "Nhật ký mùa mật: Nâng cầu ong chín",
+    "description": "Cầu mật thực tế thu hoạch chính mùa hoa nhãn lồng Khoái Châu.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 25
+  },
+  {
+    "id": "image_z7934925894470_eaec20b4a8ddf658eda6c25f188b9167",
+    "type": "image",
+    "src": "./assets/images/z7934925894470_eaec20b4a8ddf658eda6c25f188b9167.jpg",
+    "title": "Hình ảnh thực tế z7934925894470_eaec20b4a8ddf658eda6c25f188b9167",
+    "description": "Hình ảnh thực tế sinh động từ cơ sở sản xuất mật ong Chú Ưng tại Hưng Yên.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 26
+  },
+  {
+    "id": "image_z7934925894500_6e076aad627847913ef7d341cd6143e3",
+    "type": "image",
+    "src": "./assets/images/z7934925894500_6e076aad627847913ef7d341cd6143e3.jpg",
+    "title": "Các tầng cầu mật xếp ngăn nắp",
+    "description": "Cầu sáp mật xếp gọn gàng trong khay để di chuyển tới vị trí máy quay mật.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 27
+  },
+  {
+    "id": "image_z7934925894535_da087fe772e8008f83707d54a7a73b6b",
+    "type": "image",
+    "src": "./assets/images/z7934925894535_da087fe772e8008f83707d54a7a73b6b.jpg",
+    "title": "Nhiều cầu mật sẵn sàng để quay ly tâm",
+    "description": "Thành phẩm cầu sáp căng mật thu gom về từ các tổ ong liên kết Hàm Tử.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 28
+  },
+  {
+    "id": "image_z7934925894598_203b034dbd98ab2e96f8dc7cfee1186c",
+    "type": "image",
+    "src": "./assets/images/z7934925894598_203b034dbd98ab2e96f8dc7cfee1186c.jpg",
+    "title": "Khay xếp dọc các cầu mật chín hoa nhãn",
+    "description": "Cầu sáp mật hoa nhãn xếp dựng dọc chuẩn bị đưa vào công đoạn lọc thô.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 29
+  },
+  {
+    "id": "image_z7934925896987_982d33394f9c903e4f9e28fa7a130fd5",
+    "type": "image",
+    "src": "./assets/images/z7934925896987_982d33394f9c903e4f9e28fa7a130fd5.jpg",
+    "title": "Các cầu mật nhãn chín vàng ươm",
+    "description": "Từng lớp cầu sáp đắp mật chín vàng rực có độ tinh khiết cao.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 30
+  },
+  {
+    "id": "image_z7934925905945_2166953c6d5753b0338064893c55adde",
+    "type": "image",
+    "src": "./assets/images/z7934925905945_2166953c6d5753b0338064893c55adde.jpg",
+    "title": "Đặc điểm tự nhiên: Bề mặt sáp ong nhãn",
+    "description": "Cận cảnh kết cấu lỗ tổ chứa mật chín tự nhiên đặc sánh, thơm nồng mùi hoa.",
+    "tags": [
+      "knowledge"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 31
+  },
+  {
+    "id": "image_z7934925905963_5bc834da4c5772d561bde2da164b8d5a",
+    "type": "image",
+    "src": "./assets/images/z7934925905963_5bc834da4c5772d561bde2da164b8d5a.jpg",
+    "title": "Hình ảnh thực tế z7934925905963_5bc834da4c5772d561bde2da164b8d5a",
+    "description": "Hình ảnh thực tế sinh động từ cơ sở sản xuất mật ong Chú Ưng tại Hưng Yên.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 32
+  },
+  {
+    "id": "image_z7934925905971_47b9c49ceebb23a8d199795d7de908ce",
+    "type": "image",
+    "src": "./assets/images/z7934925905971_47b9c49ceebb23a8d199795d7de908ce.jpg",
+    "title": "Cầu mật chín vít nắp sáp tại tổ",
+    "description": "Ong thợ hoàn thành việc đắp sáp vít kín các lỗ tổ khi mật ong đã chín đạt chuẩn.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 33
+  },
+  {
+    "id": "image_z7934929439183_c470f9f01af5c1f009fcfce50949a4e2",
+    "type": "image",
+    "src": "./assets/images/z7934929439183_c470f9f01af5c1f009fcfce50949a4e2.jpg",
+    "title": "Trực quan bên trong thùng quay ly tâm",
+    "description": "Mật hoa nhãn tươi nguyên vắt ly tâm phun ra thành thùng cực kỳ sạch sẽ.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 34
+  },
+  {
+    "id": "image_z7934929439224_70f6afc5e1d7544336ce67500ebb7239",
+    "type": "image",
+    "src": "./assets/images/z7934929439224_70f6afc5e1d7544336ce67500ebb7239.jpg",
+    "title": "Mật ong nhãn chín bắn ly tâm",
+    "description": "Dòng mật tươi vàng óng bắn ly tâm thu gom ở đáy bồn quay inox vệ sinh.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 35
+  },
+  {
+    "id": "image_z7934929440485_76e91373594de70c3f753f08b91b9a31",
+    "type": "image",
+    "src": "./assets/images/z7934929440485_76e91373594de70c3f753f08b91b9a31.jpg",
+    "title": "Hũ mật thành phẩm trên bàn cân",
+    "description": "Kiểm nghiệm trọng lượng đóng chai chính xác của hũ thủy tinh mật ong 350ml.",
+    "tags": [
+      "product"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 36
+  },
+  {
+    "id": "image_z7934929440576_ef7aade50c075534d3780c11ba32d988",
+    "type": "image",
+    "src": "./assets/images/z7934929440576_ef7aade50c075534d3780c11ba32d988.jpg",
+    "title": "Hình ảnh thực tế z7934929440576_ef7aade50c075534d3780c11ba32d988",
+    "description": "Hình ảnh thực tế sinh động từ cơ sở sản xuất mật ong Chú Ưng tại Hưng Yên.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 37
+  },
+  {
+    "id": "image_z7934929452309_661d016f7326323944e4e7c6092414b4",
+    "type": "image",
+    "src": "./assets/images/z7934929452309_661d016f7326323944e4e7c6092414b4.jpg",
+    "title": "Quy trình cắt nắp cầu ong lấy mật",
+    "description": "Thao tác gạt bỏ lớp nắp sáp ngoài để mật hoa nhãn vàng óng chảy ra dễ dàng.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 38
+  },
+  {
+    "id": "image_z7934929452430_4e17b69d29332b14592c3ef2c80ed211",
+    "type": "image",
+    "src": "./assets/images/z7934929452430_4e17b69d29332b14592c3ef2c80ed211.jpg",
+    "title": "Cửa tổ ong hoạt động nhộn nhịp",
+    "description": "Hàng ngàn chú ong thợ di chuyển ra vào cửa tổ mang phấn và mật hoa về tổ.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 39
+  },
+  {
+    "id": "image_z7934929452444_ced18ba834d8fd6bf52ffdafa4ae6283",
+    "type": "image",
+    "src": "./assets/images/z7934929452444_ced18ba834d8fd6bf52ffdafa4ae6283.jpg",
+    "title": "Đàn ong thợ thụ phấn hoa nhãn",
+    "description": "Ong thợ thụ phấn trên chùm hoa nhãn lồng nở rộ đẫm mật hoa ngày xuân.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 40
+  },
+  {
+    "id": "image_z7934929481914_21f6125cd8d066d4df2db4cfb58cf8b8",
+    "type": "image",
+    "src": "./assets/images/z7934929481914_21f6125cd8d066d4df2db4cfb58cf8b8.jpg",
+    "title": "Cầu mật nhãn lồng chín đều",
+    "description": "Mật nhãn chín có màu sắc vàng hổ phách tươi sáng đặc trưng vô cùng cuốn mắt.",
+    "tags": [
+      "knowledge"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 41
+  },
+  {
+    "id": "image_z7934929481933_b6fa7ce95b1aab1fd6687831a4b4b7f6",
+    "type": "image",
+    "src": "./assets/images/z7934929481933_b6fa7ce95b1aab1fd6687831a4b4b7f6.jpg",
+    "title": "Xếp chồng cầu mật chín thu hoạch tại chỗ",
+    "description": "Mật chín hoa nhãn nguyên chất sau khi thu gom từ các đàn ong chăn mùa xuân.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 42
+  },
+  {
+    "id": "image_z7934929492840_05a12838a996d620c218795ef481156a",
+    "type": "image",
+    "src": "./assets/images/z7934929492840_05a12838a996d620c218795ef481156a.jpg",
+    "title": "Người nuôi ong nhấc cầu mật kiểm tra",
+    "description": "Hình ảnh tư liệu thực tế quá trình theo dõi độ chín sinh học của cầu mật tại nguồn.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 43
+  },
+  {
+    "id": "image_z7934929513784_8c45d4e557a46fd27114be1c1c56850a",
+    "type": "image",
+    "src": "./assets/images/z7934929513784_8c45d4e557a46fd27114be1c1c56850a.jpg",
+    "title": "Kiểm tra và ổn định cầu sáp mật ong",
+    "description": "Công đoạn kiểm tra và làm sạch sáp thừa xung quanh thành cầu trước khi cho vào bồn quay.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 44
+  },
+  {
+    "id": "image_z7934929513797_b7c8e5a84cc7215d747ef8c54db7d37d",
+    "type": "image",
+    "src": "./assets/images/z7934929513797_b7c8e5a84cc7215d747ef8c54db7d37d.jpg",
+    "title": "Cắt tỉa nắp sáp cầu ong mật chuẩn xác",
+    "description": "Cắt nắp sáp nhanh và khéo léo giúp giữ nguyên cấu trúc bánh sáp ong tái sử dụng.",
+    "tags": [
+      "harvest"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 45
+  },
+  {
+    "id": "image_z7934929517914_cfe9cad34344d2e809ed8064d763fbee",
+    "type": "image",
+    "src": "./assets/images/z7934929517914_cfe9cad34344d2e809ed8064d763fbee.jpg",
+    "title": "Cầu ong mật chín đặt trong thùng di đàn",
+    "description": "Kiểm tra tổ ong mật tại vườn nhãn để chuẩn bị chuyển vùng chăn thả thụ phấn.",
+    "tags": [
+      "beekeeper"
+    ],
+    "section": "gallery",
+    "featured": false,
+    "is_ai": false,
+    "order": 46
+  },
+  {
+    "id": "image_z7934929517928_fae6be6b4e64418768984226cd3c3fe2",
+    "type": "image",
+    "src": "./assets/images/z7934929517928_fae6be6b4e64418768984226cd3c3fe2.jpg",
+    "title": "Cầu sáp mật chín vít nắp trắng tinh",
+    "description": "Kết cấu nắp sáp ong trắng muốt bọc kín giọt mật đã đạt độ chín lý tưởng.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 47
+  },
+  {
+    "id": "image_z7934929517957_ed39e35611563a868d4a6b2cfa159e5d",
+    "type": "image",
+    "src": "./assets/images/z7934929517957_ed39e35611563a868d4a6b2cfa159e5d.jpg",
+    "title": "Toàn cảnh cầu ong chín vàng vít sáp",
+    "description": "Cầu sáp ong được vít sáp phủ kín toàn bộ bề mặt, dấu hiệu đạt chuẩn thu hoạch.",
+    "tags": [
+      "honeycomb"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 48
+  },
+  {
+    "id": "image_z7934929532559_9fda3452c3c401fc93d4ca1087900aff",
+    "type": "image",
+    "src": "./assets/images/z7934929532559_9fda3452c3c401fc93d4ca1087900aff.jpg",
+    "title": "Kiến thức nuôi ong: Cấu trúc bánh tổ",
+    "description": "Cận cảnh cấu tạo hình học lục giác hoàn hảo của các lỗ tổ sáp chứa đầy ấu trùng và mật ong.",
+    "tags": [
+      "knowledge"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 49
+  },
+  {
+    "id": "image_z7934929532582_d098f54c565e6c6c0731246bf3a5023c",
+    "type": "image",
+    "src": "./assets/images/z7934929532582_d098f54c565e6c6c0731246bf3a5023c.jpg",
+    "title": "Miếng mật sáp nhãn tươi trên tay",
+    "description": "Thưởng thức miếng mật sáp nhãn dẻo quánh, vàng thơm ngọt ngào cắt trực tiếp từ cầu ong.",
+    "tags": [
+      "knowledge"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 50
+  },
+  {
+    "id": "image_z7939128479073_e81af4d55ffaf9059d18827736ecc5c5",
+    "type": "image",
+    "src": "./assets/images/z7939128479073_e81af4d55ffaf9059d18827736ecc5c5.jpg",
+    "title": "Cẩm nang hướng dẫn sử dụng mật ong nhãn",
+    "description": "Infographic chi tiết về cách dùng, liều lượng và mẹo bảo quản mật ong nhãn chuẩn xác tại gia đình.",
+    "tags": [
+      "knowledge"
+    ],
+    "section": "gallery",
+    "featured": true,
+    "is_ai": false,
+    "order": 51
+  }
+]

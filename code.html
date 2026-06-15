@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mật Ong Chú Ưng - Trang Chủ</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary-fixed-dim": "#ffb68d",
+                "surface-container-high": "#ebe8e2",
+                "secondary-fixed": "#ffdbc9",
+                "on-secondary-fixed-variant": "#763400",
+                "on-error": "#ffffff",
+                "tertiary-container": "#a0c18c",
+                "on-secondary": "#ffffff",
+                "on-primary-container": "#614200",
+                "tertiary": "#496639",
+                "primary-fixed": "#ffdead",
+                "on-secondary-container": "#672c00",
+                "on-surface": "#1c1c18",
+                "outline": "#847560",
+                "surface-container-highest": "#e5e2dc",
+                "secondary": "#9a4600",
+                "on-tertiary-fixed-variant": "#324e24",
+                "surface-dim": "#dcdad4",
+                "on-background": "#1c1c18",
+                "tertiary-fixed-dim": "#afd09a",
+                "on-tertiary-container": "#334f25",
+                "error": "#ba1a1a",
+                "primary-fixed-dim": "#ffba3b",
+                "background": "#fcf9f3",
+                "primary": "#7f5700",
+                "surface-variant": "#e5e2dc",
+                "primary-container": "#f2a900",
+                "on-primary": "#ffffff",
+                "on-surface-variant": "#514533",
+                "inverse-surface": "#31312d",
+                "outline-variant": "#d6c4ac",
+                "on-error-container": "#93000a",
+                "inverse-primary": "#ffba3b",
+                "secondary-container": "#fd8a3e",
+                "inverse-on-surface": "#f3f0ea",
+                "surface-container": "#f0eee8",
+                "surface": "#fcf9f3",
+                "error-container": "#ffdad6",
+                "on-primary-fixed": "#281900",
+                "on-secondary-fixed": "#321200",
+                "on-tertiary-fixed": "#072100",
+                "surface-container-low": "#f6f3ed",
+                "surface-bright": "#fcf9f3",
+                "on-tertiary": "#ffffff",
+                "on-primary-fixed-variant": "#604100",
+                "tertiary-fixed": "#caedb4",
+                "surface-tint": "#7f5700",
+                "surface-container-lowest": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "gutter-mobile": "16px",
+                "base": "8px",
+                "gutter-desktop": "24px",
+                "margin-mobile": "20px",
+                "margin-desktop": "80px"
+        },
+        "fontFamily": {
+                "label-sm": [
+                        "Work Sans"
+                ],
+                "headline-lg-mobile": [
+                        "Plus Jakarta Sans"
+                ],
+                "headline-lg": [
+                        "Plus Jakarta Sans"
+                ],
+                "body-lg": [
+                        "Plus Jakarta Sans"
+                ],
+                "title-md": [
+                        "Plus Jakarta Sans"
+                ],
+                "body-md": [
+                        "Plus Jakarta Sans"
+                ],
+                "display-lg": [
+                        "Plus Jakarta Sans"
+                ]
+        },
+        "fontSize": {
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "36px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "title-md": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-pattern {
+            background-color: #fcf9f3;
+            background-image: radial-gradient(#f2a900 0.5px, transparent 0.5px), radial-gradient(#f2a900 0.5px, #fcf9f3 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+            background-attachment: fixed;
+            opacity: 0.8;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto">
+<div class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold text-primary dark:text-primary-fixed-dim cursor-pointer hover:scale-105 transition-transform duration-300">
+                Mật Ong Chú Ưng
+            </div>
+<nav class="hidden md:flex gap-8 items-center font-title-md text-title-md">
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Trang Chủ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 hover:-translate-y-0.5 transform inline-block" href="#">Câu Chuyện</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 hover:-translate-y-0.5 transform inline-block" href="#">Truy Xuất</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 hover:-translate-y-0.5 transform inline-block" href="#">Sản Phẩm</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 hover:-translate-y-0.5 transform inline-block" href="#">Đánh Giá</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center justify-center text-on-surface-variant hover:text-primary hover:scale-110 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="bg-primary text-on-primary font-title-md text-title-md px-6 py-2 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-md hover:shadow-lg">
+                    Mua Ngay
+                </button>
+<button class="md:hidden flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[80vh] flex items-center overflow-hidden px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto py-16">
+<div class="absolute inset-0 z-0 hero-pattern opacity-30"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10 w-full">
+<div class="flex flex-col gap-6 fade-in-up">
+<div class="inline-flex items-center gap-2 bg-tertiary-container/20 text-tertiary font-label-sm text-label-sm px-3 py-1.5 rounded-full w-fit hover:bg-tertiary-container/30 transition-colors cursor-default">
+<span class="material-symbols-outlined text-[16px] fill-icon" data-icon="verified">verified</span>
+                        100% Nguyên Chất
+                    </div>
+<h1 class="font-display-lg text-display-lg text-primary">
+                        Mật Ong Hoa Nhãn Hưng Yên <br/>
+<span class="text-secondary">Tinh Túy Từ Thiên Nhiên</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        100% nguyên chất, không chất bảo quản. Truy xuất nguồn gốc minh bạch từng giọt mật. Đậm đà hương vị truyền thống từ vườn ong Chú Ưng.
+                    </p>
+<div class="flex gap-4 mt-4">
+<button class="bg-primary text-on-primary font-title-md text-title-md px-8 py-3 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-md hover:shadow-lg hover:-translate-y-0.5">
+                            Khám Phá Ngay
+                        </button>
+<button class="border-2 border-secondary text-secondary font-title-md text-title-md px-8 py-3 rounded-full hover:bg-secondary hover:text-on-secondary transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-sm hover:shadow-md">
+                            Mua Ngay
+                        </button>
+</div>
+</div>
+<div class="relative w-full h-[500px] rounded-2xl overflow-hidden shadow-2xl fade-in-up shadow-primary/20 animate-float group cursor-pointer">
+<img alt="Sản phẩm mật ong Chú Ưng Hưng Yên nguyên chất trong các chai lọ thủy tinh tuyệt đẹp, được đặt trên bàn gỗ mộc mạc bên cửa sổ với ánh sáng tự nhiên ấm áp, nền là vườn nhãn xanh tươi." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVruQk035XQiT2vFrwHkqV87jIjnmhjdqsz91xoa9gswONvK5KWy34coBZ8saHZ1eMiNYixH-LhQaajU3XTaYlKrvOAbuoZ6M8I-z8KbqVXsNu-EIEsjhyc5-mhiRRqnZnYA_7UcKJCPl8JxsJqPidYmHsmIgKtvx3pD-CIY-VH-UV4MsCS7HLH9-doc0coplWtMWXf5G0GDI1MbBbY_LjFrjH0LYtshePNZEEhFI-m7tO9kGVkRe2MokM4a9nydD0XrM9np_vkxtF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+</div>
+</section>
+<!-- Truy Xuất Nguồn Gốc Section -->
+<section class="py-24 bg-surface-container-low px-margin-mobile md:px-margin-desktop">
+<div class="max-w-[1440px] mx-auto">
+<div class="text-center mb-16 fade-in-up">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Hành Trình Minh Bạch</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Từ những bông hoa nhãn đẫm sương mai đến bàn ăn của gia đình bạn, mỗi giọt mật đều được nâng niu và kiểm soát chặt chẽ.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+<!-- Connecting line for desktop -->
+<div class="hidden md:block absolute top-12 left-[12%] right-[12%] h-0.5 bg-outline-variant/50 z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center fade-in-up group hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 100ms;">
+<div class="w-24 h-24 bg-surface rounded-full flex items-center justify-center shadow-md mb-6 border-4 border-surface-container-low group-hover:border-primary-container group-hover:shadow-lg transition-all duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl text-secondary fill-icon group-hover:text-primary transition-colors duration-300" data-icon="yard">yard</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-2 group-hover:text-primary transition-colors duration-300">Vườn Nhãn Hưng Yên</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Nguồn mật hoa thuần khiết từ thủ phủ nhãn lồng trứ danh.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center fade-in-up group hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 200ms;">
+<div class="w-24 h-24 bg-surface rounded-full flex items-center justify-center shadow-md mb-6 border-4 border-surface-container-low group-hover:border-primary-container group-hover:shadow-lg transition-all duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl text-secondary fill-icon group-hover:text-primary transition-colors duration-300" data-icon="hive">hive</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-2 group-hover:text-primary transition-colors duration-300">Thu Hoạch Thủ Công</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Quay mật đúng độ chín, giữ trọn vẹn dưỡng chất tự nhiên.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center fade-in-up group hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 300ms;">
+<div class="w-24 h-24 bg-surface rounded-full flex items-center justify-center shadow-md mb-6 border-4 border-surface-container-low group-hover:border-primary-container group-hover:shadow-lg transition-all duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl text-secondary fill-icon group-hover:text-primary transition-colors duration-300" data-icon="inventory_2">inventory_2</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-2 group-hover:text-primary transition-colors duration-300">Đóng Gói Tiêu Chuẩn</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Quy trình khép kín, vô trùng, đảm bảo vệ sinh an toàn thực phẩm.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center text-center fade-in-up group hover:-translate-y-2 transition-transform duration-300" style="transition-delay: 400ms;">
+<div class="w-24 h-24 bg-surface rounded-full flex items-center justify-center shadow-md mb-6 border-4 border-surface-container-low group-hover:border-primary-container group-hover:shadow-lg transition-all duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-4xl text-secondary fill-icon group-hover:text-primary transition-colors duration-300" data-icon="family_restroom">family_restroom</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-2 group-hover:text-primary transition-colors duration-300">Đến Tay Người Dùng</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Sản phẩm hoàn hảo mang lại sức khỏe và niềm vui cho gia đình.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sản Phẩm Section (Bento Grid Style) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+<div class="flex justify-between items-end mb-12 fade-in-up">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Sản Phẩm Nổi Bật</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Khám phá các dòng mật ong nguyên chất từ Chú Ưng.</p>
+</div>
+<a class="hidden md:inline-flex items-center gap-2 text-secondary font-title-md text-title-md hover:text-primary hover:underline transition-colors duration-300 group" href="#">
+                    Xem tất cả <span class="material-symbols-outlined transform group-hover:translate-x-1 transition-transform duration-300" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Featured Product -->
+<div class="md:col-span-2 bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 relative group fade-in-up border border-outline-variant/30 flex flex-col md:flex-row h-full hover:-translate-y-1">
+<div class="w-full md:w-1/2 h-64 md:h-full relative overflow-hidden">
+<img alt="Chai mật ong hoa nhãn Hưng Yên dung tích lớn 500ml, màu vàng óng ả, nhãn mác thiết kế cổ điển đẹp mắt, đặt cạnh mảng tổ ong tự nhiên." class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVruQk035XQiT2vFrwHkqV87jIjnmhjdqsz91xoa9gswONvK5KWy34coBZ8saHZ1eMiNYixH-LhQaajU3XTaYlKrvOAbuoZ6M8I-z8KbqVXsNu-EIEsjhyc5-mhiRRqnZnYA_7UcKJCPl8JxsJqPidYmHsmIgKtvx3pD-CIY-VH-UV4MsCS7HLH9-doc0coplWtMWXf5G0GDI1MbBbY_LjFrjH0LYtshePNZEEhFI-m7tO9kGVkRe2MokM4a9nydD0XrM9np_vkxtF"/>
+<div class="absolute top-4 left-4 bg-primary-container text-on-primary-container font-label-sm px-3 py-1 rounded-full shadow-md z-10">Bán Chạy Nhất</div>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500"></div>
+</div>
+<div class="p-8 flex flex-col justify-center w-full md:w-1/2 bg-gradient-to-br from-surface to-surface-container-lowest">
+<div class="inline-block bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm px-3 py-1 rounded-full w-fit mb-4">500ml</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2 group-hover:text-primary transition-colors duration-300">Mật Ong Hoa Nhãn Cao Cấp</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">Dòng sản phẩm dung tích lớn phù hợp cho nhu cầu sử dụng hàng ngày của gia đình. Vị ngọt thanh, thơm dịu đặc trưng của hoa nhãn Hưng Yên.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="font-title-md text-title-md text-primary font-bold text-2xl">350.000đ</span>
+<button class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container shadow-md hover:shadow-lg transition-all duration-300 active:scale-90 hover:scale-110">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Small Product 1 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 relative group fade-in-up border border-outline-variant/30 flex flex-col h-full hover:-translate-y-1" style="transition-delay: 150ms;">
+<div class="w-full h-56 relative overflow-hidden bg-surface-container-low">
+<img alt="Hũ thủy tinh mật ong hoa nhãn Hưng Yên nhỏ nhắn, dung tích 350ml, hoàn hảo để làm quà tặng, được rọi bởi ánh sáng nắng vàng ươm." class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVruQk035XQiT2vFrwHkqV87jIjnmhjdqsz91xoa9gswONvK5KWy34coBZ8saHZ1eMiNYixH-LhQaajU3XTaYlKrvOAbuoZ6M8I-z8KbqVXsNu-EIEsjhyc5-mhiRRqnZnYA_7UcKJCPl8JxsJqPidYmHsmIgKtvx3pD-CIY-VH-UV4MsCS7HLH9-doc0coplWtMWXf5G0GDI1MbBbY_LjFrjH0LYtshePNZEEhFI-m7tO9kGVkRe2MokM4a9nydD0XrM9np_vkxtF"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="inline-block bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm px-3 py-1 rounded-full w-fit mb-3">350ml</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-2 group-hover:text-primary transition-colors duration-300">Hũ Thủy Tinh Tiêu Chuẩn</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Lựa chọn lý tưởng để làm quà biếu hoặc dùng thử.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="font-title-md text-title-md text-primary font-bold text-xl">250.000đ</span>
+<button class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 active:scale-90 hover:scale-110 hover:shadow-md">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Vùng Nguyên Liệu Section (Glassmorphism) -->
+<section class="py-24 relative overflow-hidden fade-in-up">
+<div class="absolute inset-0 w-full h-full group">
+<img alt="Vườn nhãn Hưng Yên" class="w-full h-full object-cover transform scale-105 group-hover:scale-100 transition-transform duration-1000" data-alt="Một góc vườn nhãn lồng Hưng Yên vào mùa hoa nở rộ, ánh nắng ban mai xuyên qua những tán lá xanh mướt chiếu xuống những chùm hoa trắng ngà li ti. Những chú ong thợ chăm chỉ đang bay lượn hút mật. Khung cảnh mang vẻ đẹp bình yên, trù phú và tràn đầy sức sống của thiên nhiên vùng quê Bắc Bộ." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvnr8o4VGrmBrF0TC8W0HOMM-a_geDPrrDial5pOyFrJvSYglYi3RjR3WKzen39RCPdDW6MuYcsJFsGWquP-IzpCPBxmJTQRSJC2VdERbw5P0UC7dixjAqHFnS7jRvW4yv-El15W5KyjDHuaTrGQHYTy97NBBu-KuApoL25EEiIMpcquvTC-KlCmpMutP64hykZQbnp3NauGuZKYWE3E2bq2UZZwL99Xa04RxS4fL__TOyKH3nc-IOZRKR1s0l9iSfuD4UlwCG-01V"/>
+<div class="absolute inset-0 bg-on-surface/40 hover:bg-on-surface/30 transition-colors duration-500"></div>
+</div>
+<div class="relative z-10 max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop flex items-center min-h-[60vh]">
+<div class="bg-surface/85 backdrop-blur-xl p-8 md:p-12 rounded-3xl max-w-2xl shadow-2xl border border-surface/50 fade-in-up hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-500" style="transition-delay: 200ms;">
+<div class="flex items-center gap-3 mb-4 text-secondary">
+<span class="material-symbols-outlined fill-icon animate-bounce" data-icon="location_on" style="animation-duration: 2s;">location_on</span>
+<span class="font-title-md text-title-md tracking-wider uppercase">Thủ Phủ Nhãn Lồng</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface mb-6">Vùng Nguyên Liệu Trứ Danh</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                        Hưng Yên không chỉ nổi tiếng với những trái nhãn lồng cùi dày, ngọt lịm mà còn là "thủ phủ" của những giọt mật ong hoa nhãn hảo hạng. Khí hậu và thổ nhưỡng nơi đây tạo nên hương vị mật ong đặc trưng không thể nhầm lẫn: thơm dịu, ngọt thanh và màu vàng óng ả như nắng mùa thu.
+                    </p>
+<button class="flex items-center gap-2 border-b-2 border-primary text-primary font-title-md text-title-md pb-1 hover:text-primary-container hover:border-primary-container transition-all duration-300 group">
+                        Tìm hiểu thêm về vườn ong <span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform duration-300" data-icon="east">east</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-16 pb-8 bg-surface-container-highest dark:bg-surface-container-low mt-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto mb-12 fade-in-up">
+<div class="col-span-1 md:col-span-1">
+<div class="font-title-md text-title-md font-black text-on-surface mb-4">
+                    Mật Ong Chú Ưng
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                    Bảo tồn tinh túy thiên nhiên từ những vườn nhãn Hưng Yên bạt ngàn. Mang đến sức khỏe và sự ngọt ngào cho mọi gia đình.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-secondary hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-sm hover:shadow-md hover:scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-secondary hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-sm hover:shadow-md hover:scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</a>
+</div>
+</div>
+<div class="col-span-1" style="transition-delay: 100ms;">
+<h4 class="font-title-md text-title-md text-on-surface mb-4">Liên Kết</h4>
+<ul class="flex flex-col gap-3 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 inline-block transition-all duration-300" href="#">Về Chúng Tôi</a></li>
+<li><a class="text-primary font-semibold hover:translate-x-1 inline-block transition-all duration-300" href="#">Sản Phẩm</a></li>
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 inline-block transition-all duration-300" href="#">Câu Chuyện</a></li>
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 inline-block transition-all duration-300" href="#">Truy Xuất</a></li>
+</ul>
+</div>
+<div class="col-span-1" style="transition-delay: 200ms;">
+<h4 class="font-title-md text-title-md text-on-surface mb-4">Chính Sách</h4>
+<ul class="flex flex-col gap-3 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 inline-block transition-all duration-300" href="#">Chính Sách Giao Hàng</a></li>
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 inline-block transition-all duration-300" href="#">Đổi Trả &amp; Hoàn Tiền</a></li>
+<li><a class="text-on-surface-variant hover:text-primary hover:translate-x-1 inline-block transition-all duration-300" href="#">Bảo Mật Thông Tin</a></li>
+</ul>
+</div>
+<div class="col-span-1" style="transition-delay: 300ms;">
+<h4 class="font-title-md text-title-md text-on-surface mb-4">Liên Hệ</h4>
+<ul class="flex flex-col gap-3 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-2 hover:text-primary transition-colors duration-300 cursor-pointer">
+<span class="material-symbols-outlined text-[20px]" data-icon="location_on">location_on</span>
+<span>Khoái Châu, Hưng Yên, Việt Nam</span>
+</li>
+<li class="flex items-center gap-2 hover:text-primary transition-colors duration-300 cursor-pointer">
+<span class="material-symbols-outlined text-[20px]" data-icon="call">call</span>
+<span>0123 456 789</span>
+</li>
+<li class="mt-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-semibold border-b border-transparent hover:border-primary pb-0.5" href="#">Hợp Tác Đại Lý</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto border-t border-outline-variant/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 fade-in-up" style="transition-delay: 400ms;">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80 hover:opacity-100 transition-opacity">
+                © 2024 Mật Ong Chú Ưng Hưng Yên. Bảo tồn tinh túy thiên nhiên.
+            </p>
+<div class="flex gap-2 opacity-60 hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined hover:text-primary cursor-pointer transition-colors" data-icon="payments">payments</span>
+<span class="material-symbols-outlined hover:text-primary cursor-pointer transition-colors" data-icon="local_shipping">local_shipping</span>
+<span class="material-symbols-outlined hover:text-primary cursor-pointer transition-colors" data-icon="verified_user">verified_user</span>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth Intersection Observer for fade-in and slide-up
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px 0px -50px 0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Add a small delay for child elements if they exist
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in-up').forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body></html>

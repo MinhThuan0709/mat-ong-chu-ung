@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local review or temporary files
+.review-media/
+temp_products.txt
+scratch/
+
+# OS generated files
+.DS_Store
+Thumbs.db
